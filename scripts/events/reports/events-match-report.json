@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-28T15:57:41.971532+00:00",
+  "generated_at": "2026-11-29T15:59:58.910480+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 254,
-    "matched_events": 125,
+    "total_events": 252,
+    "matched_events": 123,
     "unmatched_events": 129,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 21,
-    "matched_by_name_city_fuzzy": 98,
-    "upcoming_14d": 101
+    "matched_by_name_city_fuzzy": 96,
+    "upcoming_14d": 99
   },
   "unmatched_venues": [
     {
@@ -28,8 +28,8 @@
       "venue_name": "Saturday",
       "venue_city": "Nevada City",
       "count": 10,
-      "sample_event_id": "trumba-213553253",
-      "sample_title": "LeGacy Presents \"Divas of Rock and Pop\"",
+      "sample_event_id": "trumba-213766105",
+      "sample_title": "Annual Holiday Craft Faire - December 5th & 6th",
       "candidate_assets": []
     },
     {
@@ -51,19 +51,10 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "saturday|grassvalley",
-      "venue_name": "Saturday",
-      "venue_city": "Grass Valley",
-      "count": 6,
-      "sample_event_id": "trumba-213040730",
-      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "tuesday|nevadacity",
       "venue_name": "Tuesday",
       "venue_city": "Nevada City",
-      "count": 6,
+      "count": 7,
       "sample_event_id": "trumba-208494265",
       "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
@@ -75,6 +66,15 @@
       "count": 5,
       "sample_event_id": "trumba-208494266",
       "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "saturday|grassvalley",
+      "venue_name": "Saturday",
+      "venue_city": "Grass Valley",
+      "count": 5,
+      "sample_event_id": "trumba-213040733",
+      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
       "candidate_assets": []
     },
     {
@@ -149,6 +149,15 @@
       ]
     },
     {
+      "venue_key": "friday|grassvalley",
+      "venue_name": "Friday",
+      "venue_city": "Grass Valley",
+      "count": 4,
+      "sample_event_id": "trumba-213040732",
+      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "mcknightcrossingshoppingcenter|",
       "venue_name": "McKnight crossing shopping center",
       "venue_city": "",
@@ -220,15 +229,6 @@
       ]
     },
     {
-      "venue_key": "friday|grassvalley",
-      "venue_name": "Friday",
-      "venue_city": "Grass Valley",
-      "count": 3,
-      "sample_event_id": "trumba-213040732",
-      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "meetingroom|pennvalley",
       "venue_name": "Meeting Room",
       "venue_city": "Penn Valley",
@@ -253,15 +253,6 @@
       "count": 2,
       "sample_event_id": "gvda-191631909",
       "sample_title": "Cars and coffee grass valley",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "gracelutheranchurch|grassvalley",
-      "venue_name": "Grace Lutheran Church",
-      "venue_city": "Grass Valley",
-      "count": 2,
-      "sample_event_id": "trumba-212272269",
-      "sample_title": "Light & Joy: Free Holiday Concert -- Grass Valley Male Voice Choir",
       "candidate_assets": []
     },
     {
@@ -405,6 +396,15 @@
       "count": 1,
       "sample_event_id": "gvda-183038851",
       "sample_title": "Playwriting Group",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "gracelutheranchurch|grassvalley",
+      "venue_name": "Grace Lutheran Church",
+      "venue_city": "Grass Valley",
+      "count": 1,
+      "sample_event_id": "trumba-212272270",
+      "sample_title": "Light & Joy: Free Holiday Concert -- Grass Valley Male Voice Choir",
       "candidate_assets": []
     },
     {
