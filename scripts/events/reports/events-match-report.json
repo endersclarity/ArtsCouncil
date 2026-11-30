@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-11-29T15:59:58.910480+00:00",
+  "generated_at": "2026-11-30T19:57:24.806243+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 252,
+    "total_events": 253,
     "matched_events": 123,
-    "unmatched_events": 129,
+    "unmatched_events": 130,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 21,
     "matched_by_name_city_fuzzy": 96,
-    "upcoming_14d": 99
+    "upcoming_14d": 100
   },
   "unmatched_venues": [
     {
       "venue_key": "monday|nevadacity",
       "venue_name": "Monday",
       "venue_city": "Nevada City",
-      "count": 12,
-      "sample_event_id": "trumba-208494264",
-      "sample_title": "175 | Land, People, Culture",
+      "count": 11,
+      "sample_event_id": "trumba-195322424",
+      "sample_title": "Nevada City Odd Fellows Open Mic",
       "candidate_assets": []
     },
     {
@@ -63,8 +63,17 @@
       "venue_key": "wednesday|nevadacity",
       "venue_name": "Wednesday",
       "venue_city": "Nevada City",
-      "count": 5,
+      "count": 6,
       "sample_event_id": "trumba-208494266",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "thursday|nevadacity",
+      "venue_name": "Thursday",
+      "venue_city": "Nevada City",
+      "count": 5,
+      "sample_event_id": "trumba-208494267",
       "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
@@ -111,15 +120,6 @@
       "count": 4,
       "sample_event_id": "gvda-173596655",
       "sample_title": "STEAM Exploration Saturdays",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "thursday|nevadacity",
-      "venue_name": "Thursday",
-      "venue_city": "Nevada City",
-      "count": 4,
-      "sample_event_id": "trumba-208494267",
-      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -198,6 +198,15 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "membershomes|",
+      "venue_name": "Members homes",
+      "venue_city": "",
+      "count": 3,
+      "sample_event_id": "trumba-183038869",
+      "sample_title": "Playwriting Group",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "easttruckeeglenshireneighborhoodmapinlink|",
       "venue_name": "East Truckee - Glenshire Neighborhood (map in link)",
       "venue_city": "",
@@ -253,15 +262,6 @@
       "count": 2,
       "sample_event_id": "gvda-191631909",
       "sample_title": "Cars and coffee grass valley",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "membershomes|",
-      "venue_name": "Members homes",
-      "venue_city": "",
-      "count": 2,
-      "sample_event_id": "trumba-183038869",
-      "sample_title": "Playwriting Group",
       "candidate_assets": []
     },
     {
@@ -396,15 +396,6 @@
       "count": 1,
       "sample_event_id": "gvda-183038851",
       "sample_title": "Playwriting Group",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "gracelutheranchurch|grassvalley",
-      "venue_name": "Grace Lutheran Church",
-      "venue_city": "Grass Valley",
-      "count": 1,
-      "sample_event_id": "trumba-212272270",
-      "sample_title": "Light & Joy: Free Holiday Concert -- Grass Valley Male Voice Choir",
       "candidate_assets": []
     },
     {
