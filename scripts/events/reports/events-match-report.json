@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-03T08:40:44.094825+00:00",
+  "generated_at": "2026-12-04T15:40:02.182119+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 255,
-    "matched_events": 125,
-    "unmatched_events": 130,
+    "total_events": 250,
+    "matched_events": 124,
+    "unmatched_events": 126,
     "matched_by_pid": 0,
-    "matched_by_alias": 7,
+    "matched_by_alias": 6,
     "matched_by_name_city": 21,
     "matched_by_name_city_fuzzy": 97,
-    "upcoming_14d": 102
+    "upcoming_14d": 97
   },
   "unmatched_venues": [
     {
@@ -48,24 +48,6 @@
       "count": 7,
       "sample_event_id": "libcal-LibCal-20247-16035875-20260316",
       "sample_title": "Ukulele for the People",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "thursday|nevadacity",
-      "venue_name": "Thursday",
-      "venue_city": "Nevada City",
-      "count": 5,
-      "sample_event_id": "trumba-208494267",
-      "sample_title": "175 | Land, People, Culture",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "thursday|grassvalley",
-      "venue_name": "Thursday",
-      "venue_city": "Grass Valley",
-      "count": 5,
-      "sample_event_id": "trumba-213040731",
-      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
       "candidate_assets": []
     },
     {
@@ -189,6 +171,15 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "thursday|nevadacity",
+      "venue_name": "Thursday",
+      "venue_city": "Nevada City",
+      "count": 4,
+      "sample_event_id": "trumba-208494272",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "unknownvenue|nevadacity",
       "venue_name": "Unknown venue",
       "venue_city": "Nevada City",
@@ -227,6 +218,15 @@
           "score": 17
         }
       ]
+    },
+    {
+      "venue_key": "thursday|grassvalley",
+      "venue_name": "Thursday",
+      "venue_city": "Grass Valley",
+      "count": 3,
+      "sample_event_id": "trumba-213040734",
+      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
+      "candidate_assets": []
     },
     {
       "venue_key": "meetingroom|pennvalley",
@@ -476,37 +476,6 @@
       "sample_event_id": "gvda-183038851",
       "sample_title": "Playwriting Group",
       "candidate_assets": []
-    },
-    {
-      "venue_key": "neighborhoodcenteroftheartslocatedinthelittonbuilding|",
-      "venue_name": "Neighborhood Center of the Arts- Located in the Litton Building",
-      "venue_city": "",
-      "count": 1,
-      "sample_event_id": "trumba-213771827",
-      "sample_title": "Holiday Show and Sale",
-      "candidate_assets": [
-        {
-          "asset_idx": 117,
-          "asset_name": "Neighborhood Center of the Arts",
-          "asset_city": "Grass Valley",
-          "asset_category": "Arts Organizations",
-          "score": 32
-        },
-        {
-          "asset_idx": 656,
-          "asset_name": "Litton Trail",
-          "asset_city": "Nevada City",
-          "asset_category": "Walks & Trails",
-          "score": 16
-        },
-        {
-          "asset_idx": 542,
-          "asset_name": "Center for the Arts",
-          "asset_city": "Grass Valley",
-          "asset_category": "Performance Spaces",
-          "score": 14
-        }
-      ]
     },
     {
       "venue_key": "northwoodsclubhouse|",
