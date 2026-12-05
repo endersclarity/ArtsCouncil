@@ -1,19 +1,28 @@
 {
-  "generated_at": "2026-12-04T15:40:02.182119+00:00",
+  "generated_at": "2026-12-05T16:05:36.810524+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 250,
-    "matched_events": 124,
-    "unmatched_events": 126,
+    "total_events": 247,
+    "matched_events": 123,
+    "unmatched_events": 124,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 21,
-    "matched_by_name_city_fuzzy": 97,
-    "upcoming_14d": 97
+    "matched_by_name_city_fuzzy": 96,
+    "upcoming_14d": 94
   },
   "unmatched_venues": [
+    {
+      "venue_key": "monday|nevadacity",
+      "venue_name": "Monday",
+      "venue_city": "Nevada City",
+      "count": 11,
+      "sample_event_id": "trumba-208494269",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
     {
       "venue_key": "saturday|nevadacity",
       "venue_name": "Saturday",
@@ -21,15 +30,6 @@
       "count": 10,
       "sample_event_id": "trumba-213766105",
       "sample_title": "Annual Holiday Craft Faire - December 5th & 6th",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "monday|nevadacity",
-      "venue_name": "Monday",
-      "venue_city": "Nevada City",
-      "count": 10,
-      "sample_event_id": "trumba-208494269",
-      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -51,43 +51,21 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "mcknightcrossingshoppingcenter|",
-      "venue_name": "McKnight crossing shopping center",
-      "venue_city": "",
-      "count": 5,
-      "sample_event_id": "trumba-191631946",
-      "sample_title": "Cars and coffee grass valley",
-      "candidate_assets": [
-        {
-          "asset_idx": 455,
-          "asset_name": "Pine Street Crossing at Nevada City",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        },
-        {
-          "asset_idx": 459,
-          "asset_name": "Purdon Crossing Bridge",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        },
-        {
-          "asset_idx": 469,
-          "asset_name": "Edwards Crossing Bridge",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        }
-      ]
-    },
-    {
       "venue_key": "saturday|grassvalley",
       "venue_name": "Saturday",
       "venue_city": "Grass Valley",
-      "count": 5,
-      "sample_event_id": "trumba-213040733",
-      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
+      "count": 6,
+      "sample_event_id": "trumba-212503628",
+      "sample_title": "Madrigal Dinner- Nevada Union Choir",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "tuesday|nevadacity",
+      "venue_name": "Tuesday",
+      "venue_city": "Nevada City",
+      "count": 6,
+      "sample_event_id": "trumba-208494270",
+      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -97,15 +75,6 @@
       "count": 5,
       "sample_event_id": "trumba-213116093",
       "sample_title": "Carve, Ink, & Paint! An Introduction to Relief Printmaking",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "tuesday|nevadacity",
-      "venue_name": "Tuesday",
-      "venue_city": "Nevada City",
-      "count": 5,
-      "sample_event_id": "trumba-208494270",
-      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -145,32 +114,6 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "friday|",
-      "venue_name": "Friday",
-      "venue_city": "",
-      "count": 4,
-      "sample_event_id": "trumba-211476824",
-      "sample_title": "2026 Glenshire Holiday Open Studios",
-      "candidate_assets": [
-        {
-          "asset_idx": 236,
-          "asset_name": "First Friday Art Walk",
-          "asset_city": "Nevada City",
-          "asset_category": "Fairs & Festivals",
-          "score": 16
-        }
-      ]
-    },
-    {
-      "venue_key": "friday|grassvalley",
-      "venue_name": "Friday",
-      "venue_city": "Grass Valley",
-      "count": 4,
-      "sample_event_id": "trumba-213040732",
-      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "thursday|nevadacity",
       "venue_name": "Thursday",
       "venue_city": "Nevada City",
@@ -180,6 +123,37 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "mcknightcrossingshoppingcenter|",
+      "venue_name": "McKnight crossing shopping center",
+      "venue_city": "",
+      "count": 4,
+      "sample_event_id": "trumba-191631947",
+      "sample_title": "Cars and coffee grass valley",
+      "candidate_assets": [
+        {
+          "asset_idx": 455,
+          "asset_name": "Pine Street Crossing at Nevada City",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        },
+        {
+          "asset_idx": 459,
+          "asset_name": "Purdon Crossing Bridge",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        },
+        {
+          "asset_idx": 469,
+          "asset_name": "Edwards Crossing Bridge",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        }
+      ]
+    },
+    {
       "venue_key": "unknownvenue|nevadacity",
       "venue_name": "Unknown venue",
       "venue_city": "Nevada City",
@@ -187,37 +161,6 @@
       "sample_event_id": "gvda-198326438",
       "sample_title": "Fogelberg Revisited &#8211; A Tribute to Dan Fogelberg",
       "candidate_assets": []
-    },
-    {
-      "venue_key": "easttruckeeglenshireneighborhoodmapinlink|",
-      "venue_name": "East Truckee - Glenshire Neighborhood (map in link)",
-      "venue_city": "",
-      "count": 3,
-      "sample_event_id": "trumba-213709158",
-      "sample_title": "Glenshire Holiday Open Studio Tour",
-      "candidate_assets": [
-        {
-          "asset_idx": 117,
-          "asset_name": "Neighborhood Center of the Arts",
-          "asset_city": "Grass Valley",
-          "asset_category": "Arts Organizations",
-          "score": 22
-        },
-        {
-          "asset_idx": 541,
-          "asset_name": "Art Truckee",
-          "asset_city": "Truckee",
-          "asset_category": "Performance Spaces",
-          "score": 17
-        },
-        {
-          "asset_idx": 560,
-          "asset_name": "Salty Gebhardt Amphitheater -Truckee River Park",
-          "asset_city": "Truckee",
-          "asset_category": "Performance Spaces",
-          "score": 17
-        }
-      ]
     },
     {
       "venue_key": "thursday|grassvalley",
@@ -256,50 +199,33 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "atelier|",
-      "venue_name": "Atelier",
+      "venue_key": "easttruckeeglenshireneighborhoodmapinlink|",
+      "venue_name": "East Truckee - Glenshire Neighborhood (map in link)",
       "venue_city": "",
       "count": 2,
-      "sample_event_id": "trumba-114306319",
-      "sample_title": "#socialsketch + #write_on",
+      "sample_event_id": "trumba-213709159",
+      "sample_title": "Glenshire Holiday Open Studio Tour",
       "candidate_assets": [
         {
-          "asset_idx": 275,
-          "asset_name": "Atelier",
+          "asset_idx": 117,
+          "asset_name": "Neighborhood Center of the Arts",
+          "asset_city": "Grass Valley",
+          "asset_category": "Arts Organizations",
+          "score": 22
+        },
+        {
+          "asset_idx": 541,
+          "asset_name": "Art Truckee",
           "asset_city": "Truckee",
-          "asset_category": "Galleries & Museums",
+          "asset_category": "Performance Spaces",
           "score": 17
-        }
-      ]
-    },
-    {
-      "venue_key": "historicdowntowntruckee|",
-      "venue_name": "Historic Downtown Truckee",
-      "venue_city": "",
-      "count": 2,
-      "sample_event_id": "trumba-101048725",
-      "sample_title": "First Fridays",
-      "candidate_assets": [
-        {
-          "asset_idx": 574,
-          "asset_name": "Historic Mount St. Mary’s Preservation Committee",
-          "asset_city": "Grass Valley",
-          "asset_category": "Preservation & Culture",
-          "score": 18
         },
         {
-          "asset_idx": 583,
-          "asset_name": "North Star Historic Conservancy",
-          "asset_city": "Grass Valley",
-          "asset_category": "Preservation & Culture",
-          "score": 18
-        },
-        {
-          "asset_idx": 346,
-          "asset_name": "Chicago Park Historic Agricultural Community",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
+          "asset_idx": 560,
+          "asset_name": "Salty Gebhardt Amphitheater -Truckee River Park",
+          "asset_city": "Truckee",
+          "asset_category": "Performance Spaces",
+          "score": 17
         }
       ]
     },
@@ -331,6 +257,41 @@
           "asset_city": "Grass Valley",
           "asset_category": "Eat, Drink & Stay",
           "score": 29
+        }
+      ]
+    },
+    {
+      "venue_key": "goldiesartbar|",
+      "venue_name": "Goldie's Art Bar",
+      "venue_city": "",
+      "count": 2,
+      "sample_event_id": "trumba-214858371",
+      "sample_title": "Kids' Animal Collage",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "friday|grassvalley",
+      "venue_name": "Friday",
+      "venue_city": "Grass Valley",
+      "count": 2,
+      "sample_event_id": "trumba-213040735",
+      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "friday|",
+      "venue_name": "Friday",
+      "venue_city": "",
+      "count": 2,
+      "sample_event_id": "trumba-195220570",
+      "sample_title": "58th Annual Cornish Christmas",
+      "candidate_assets": [
+        {
+          "asset_idx": 236,
+          "asset_name": "First Friday Art Walk",
+          "asset_city": "Nevada City",
+          "asset_category": "Fairs & Festivals",
+          "score": 16
         }
       ]
     },
@@ -478,13 +439,35 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "northwoodsclubhouse|",
-      "venue_name": "Northwoods Clubhouse",
+      "venue_key": "wildriverschool|",
+      "venue_name": "Wild River School",
       "venue_city": "",
       "count": 1,
-      "sample_event_id": "trumba-113922964",
-      "sample_title": "Kids Night Out",
-      "candidate_assets": []
+      "sample_event_id": "trumba-214129501",
+      "sample_title": "Wild River Winter Faire",
+      "candidate_assets": [
+        {
+          "asset_idx": 147,
+          "asset_name": "Tahoe Truckee School of Music",
+          "asset_city": "Truckee",
+          "asset_category": "Arts Organizations",
+          "score": 16
+        },
+        {
+          "asset_idx": 154,
+          "asset_name": "Truckee High School Bands",
+          "asset_city": "Truckee",
+          "asset_category": "Arts Organizations",
+          "score": 16
+        },
+        {
+          "asset_idx": 323,
+          "asset_name": "Nevada City High School Site",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 16
+        }
+      ]
     },
     {
       "venue_key": "sunday|",
@@ -530,6 +513,63 @@
       "sample_event_id": "trumba-191712440",
       "sample_title": "Spring Street Swing Out",
       "candidate_assets": []
+    },
+    {
+      "venue_key": "goldiesartbar|grassvalley",
+      "venue_name": "Goldie's Art Bar",
+      "venue_city": "Grass Valley",
+      "count": 1,
+      "sample_event_id": "trumba-214858372",
+      "sample_title": "Kids’ Winter Collage",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "atelier|",
+      "venue_name": "Atelier",
+      "venue_city": "",
+      "count": 1,
+      "sample_event_id": "trumba-114306320",
+      "sample_title": "#socialsketch + #write_on",
+      "candidate_assets": [
+        {
+          "asset_idx": 275,
+          "asset_name": "Atelier",
+          "asset_city": "Truckee",
+          "asset_category": "Galleries & Museums",
+          "score": 17
+        }
+      ]
+    },
+    {
+      "venue_key": "historicdowntowntruckee|",
+      "venue_name": "Historic Downtown Truckee",
+      "venue_city": "",
+      "count": 1,
+      "sample_event_id": "trumba-101048726",
+      "sample_title": "First Fridays",
+      "candidate_assets": [
+        {
+          "asset_idx": 574,
+          "asset_name": "Historic Mount St. Mary’s Preservation Committee",
+          "asset_city": "Grass Valley",
+          "asset_category": "Preservation & Culture",
+          "score": 18
+        },
+        {
+          "asset_idx": 583,
+          "asset_name": "North Star Historic Conservancy",
+          "asset_city": "Grass Valley",
+          "asset_category": "Preservation & Culture",
+          "score": 18
+        },
+        {
+          "asset_idx": 346,
+          "asset_name": "Chicago Park Historic Agricultural Community",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        }
+      ]
     }
   ],
   "category_coverage": {
