@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-05T16:05:36.810524+00:00",
+  "generated_at": "2026-12-06T16:08:46.237622+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 247,
-    "matched_events": 123,
-    "unmatched_events": 124,
+    "total_events": 239,
+    "matched_events": 122,
+    "unmatched_events": 117,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
-    "matched_by_name_city": 21,
+    "matched_by_name_city": 20,
     "matched_by_name_city_fuzzy": 96,
-    "upcoming_14d": 94
+    "upcoming_14d": 86
   },
   "unmatched_venues": [
     {
@@ -21,15 +21,6 @@
       "count": 11,
       "sample_event_id": "trumba-208494269",
       "sample_title": "175 | Land, People, Culture",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "saturday|nevadacity",
-      "venue_name": "Saturday",
-      "venue_city": "Nevada City",
-      "count": 10,
-      "sample_event_id": "trumba-213766105",
-      "sample_title": "Annual Holiday Craft Faire - December 5th & 6th",
       "candidate_assets": []
     },
     {
@@ -51,12 +42,12 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "saturday|grassvalley",
+      "venue_key": "saturday|nevadacity",
       "venue_name": "Saturday",
-      "venue_city": "Grass Valley",
-      "count": 6,
-      "sample_event_id": "trumba-212503628",
-      "sample_title": "Madrigal Dinner- Nevada Union Choir",
+      "venue_city": "Nevada City",
+      "count": 7,
+      "sample_event_id": "trumba-213116097",
+      "sample_title": "Glassblowing for Beginners – Make a Paperweight",
       "candidate_assets": []
     },
     {
@@ -69,21 +60,21 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "wednesday|nevadacity",
+      "venue_name": "Wednesday",
+      "venue_city": "Nevada City",
+      "count": 6,
+      "sample_event_id": "trumba-208494271",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "sunday|nevadacity",
       "venue_name": "Sunday",
       "venue_city": "Nevada City",
       "count": 5,
       "sample_event_id": "trumba-213116093",
       "sample_title": "Carve, Ink, & Paint! An Introduction to Relief Printmaking",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "wednesday|nevadacity",
-      "venue_name": "Wednesday",
-      "venue_city": "Nevada City",
-      "count": 5,
-      "sample_event_id": "trumba-208494271",
-      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -154,6 +145,15 @@
       ]
     },
     {
+      "venue_key": "saturday|grassvalley",
+      "venue_name": "Saturday",
+      "venue_city": "Grass Valley",
+      "count": 4,
+      "sample_event_id": "trumba-214310493",
+      "sample_title": "Christmas at the Historic North Star House",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "unknownvenue|nevadacity",
       "venue_name": "Unknown venue",
       "venue_city": "Nevada City",
@@ -197,68 +197,6 @@
       "sample_event_id": "gvda-191631909",
       "sample_title": "Cars and coffee grass valley",
       "candidate_assets": []
-    },
-    {
-      "venue_key": "easttruckeeglenshireneighborhoodmapinlink|",
-      "venue_name": "East Truckee - Glenshire Neighborhood (map in link)",
-      "venue_city": "",
-      "count": 2,
-      "sample_event_id": "trumba-213709159",
-      "sample_title": "Glenshire Holiday Open Studio Tour",
-      "candidate_assets": [
-        {
-          "asset_idx": 117,
-          "asset_name": "Neighborhood Center of the Arts",
-          "asset_city": "Grass Valley",
-          "asset_category": "Arts Organizations",
-          "score": 22
-        },
-        {
-          "asset_idx": 541,
-          "asset_name": "Art Truckee",
-          "asset_city": "Truckee",
-          "asset_category": "Performance Spaces",
-          "score": 17
-        },
-        {
-          "asset_idx": 560,
-          "asset_name": "Salty Gebhardt Amphitheater -Truckee River Park",
-          "asset_city": "Truckee",
-          "asset_category": "Performance Spaces",
-          "score": 17
-        }
-      ]
-    },
-    {
-      "venue_key": "lucchesivineyards|",
-      "venue_name": "Lucchesi Vineyards",
-      "venue_city": "",
-      "count": 2,
-      "sample_event_id": "trumba-213299388",
-      "sample_title": "Make a Fresh and Festive Holiday Wreath",
-      "candidate_assets": [
-        {
-          "asset_idx": 549,
-          "asset_name": "Lucchesi Vineyards & Winery",
-          "asset_city": "Grass Valley",
-          "asset_category": "Performance Spaces",
-          "score": 29
-        },
-        {
-          "asset_idx": 293,
-          "asset_name": "Lucchesi Vineyards Tasting Room",
-          "asset_city": "Grass Valley",
-          "asset_category": "Galleries & Museums",
-          "score": 29
-        },
-        {
-          "asset_idx": 42,
-          "asset_name": "Lucchesi Vineyards Tasting Room",
-          "asset_city": "Grass Valley",
-          "asset_category": "Eat, Drink & Stay",
-          "score": 29
-        }
-      ]
     },
     {
       "venue_key": "goldiesartbar|",
@@ -439,33 +377,33 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "wildriverschool|",
-      "venue_name": "Wild River School",
+      "venue_key": "easttruckeeglenshireneighborhoodmapinlink|",
+      "venue_name": "East Truckee - Glenshire Neighborhood (map in link)",
       "venue_city": "",
       "count": 1,
-      "sample_event_id": "trumba-214129501",
-      "sample_title": "Wild River Winter Faire",
+      "sample_event_id": "trumba-213709160",
+      "sample_title": "Glenshire Holiday Open Studio Tour",
       "candidate_assets": [
         {
-          "asset_idx": 147,
-          "asset_name": "Tahoe Truckee School of Music",
-          "asset_city": "Truckee",
+          "asset_idx": 117,
+          "asset_name": "Neighborhood Center of the Arts",
+          "asset_city": "Grass Valley",
           "asset_category": "Arts Organizations",
-          "score": 16
+          "score": 22
         },
         {
-          "asset_idx": 154,
-          "asset_name": "Truckee High School Bands",
+          "asset_idx": 541,
+          "asset_name": "Art Truckee",
           "asset_city": "Truckee",
-          "asset_category": "Arts Organizations",
-          "score": 16
+          "asset_category": "Performance Spaces",
+          "score": 17
         },
         {
-          "asset_idx": 323,
-          "asset_name": "Nevada City High School Site",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 16
+          "asset_idx": 560,
+          "asset_name": "Salty Gebhardt Amphitheater -Truckee River Park",
+          "asset_city": "Truckee",
+          "asset_category": "Performance Spaces",
+          "score": 17
         }
       ]
     },
@@ -568,6 +506,37 @@
           "asset_city": "",
           "asset_category": "Historic Landmarks",
           "score": 18
+        }
+      ]
+    },
+    {
+      "venue_key": "lucchesivineyards|",
+      "venue_name": "Lucchesi Vineyards",
+      "venue_city": "",
+      "count": 1,
+      "sample_event_id": "trumba-213299389",
+      "sample_title": "So Cozy Craft Time: Learn to Knit",
+      "candidate_assets": [
+        {
+          "asset_idx": 549,
+          "asset_name": "Lucchesi Vineyards & Winery",
+          "asset_city": "Grass Valley",
+          "asset_category": "Performance Spaces",
+          "score": 29
+        },
+        {
+          "asset_idx": 293,
+          "asset_name": "Lucchesi Vineyards Tasting Room",
+          "asset_city": "Grass Valley",
+          "asset_category": "Galleries & Museums",
+          "score": 29
+        },
+        {
+          "asset_idx": 42,
+          "asset_name": "Lucchesi Vineyards Tasting Room",
+          "asset_city": "Grass Valley",
+          "asset_category": "Eat, Drink & Stay",
+          "score": 29
         }
       ]
     }
