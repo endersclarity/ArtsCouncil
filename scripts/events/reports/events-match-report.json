@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-06T16:08:46.237622+00:00",
+  "generated_at": "2026-12-07T20:30:12.071279+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 239,
-    "matched_events": 122,
-    "unmatched_events": 117,
+    "total_events": 235,
+    "matched_events": 121,
+    "unmatched_events": 114,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 20,
-    "matched_by_name_city_fuzzy": 96,
-    "upcoming_14d": 86
+    "matched_by_name_city_fuzzy": 95,
+    "upcoming_14d": 82
   },
   "unmatched_venues": [
     {
       "venue_key": "monday|nevadacity",
       "venue_name": "Monday",
       "venue_city": "Nevada City",
-      "count": 11,
-      "sample_event_id": "trumba-208494269",
-      "sample_title": "175 | Land, People, Culture",
+      "count": 10,
+      "sample_event_id": "trumba-195322425",
+      "sample_title": "Nevada City Odd Fellows Open Mic",
       "candidate_assets": []
     },
     {
@@ -69,12 +69,12 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "sunday|nevadacity",
-      "venue_name": "Sunday",
+      "venue_key": "thursday|nevadacity",
+      "venue_name": "Thursday",
       "venue_city": "Nevada City",
       "count": 5,
-      "sample_event_id": "trumba-213116093",
-      "sample_title": "Carve, Ink, & Paint! An Introduction to Relief Printmaking",
+      "sample_event_id": "trumba-208494272",
+      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -102,15 +102,6 @@
       "count": 4,
       "sample_event_id": "gvda-173596655",
       "sample_title": "STEAM Exploration Saturdays",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "thursday|nevadacity",
-      "venue_name": "Thursday",
-      "venue_city": "Nevada City",
-      "count": 4,
-      "sample_event_id": "trumba-208494272",
-      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -169,6 +160,15 @@
       "count": 3,
       "sample_event_id": "trumba-213040734",
       "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "sunday|nevadacity",
+      "venue_name": "Sunday",
+      "venue_city": "Nevada City",
+      "count": 3,
+      "sample_event_id": "trumba-209752850",
+      "sample_title": "Gremlins (1984)",
       "candidate_assets": []
     },
     {
@@ -375,37 +375,6 @@
       "sample_event_id": "gvda-183038851",
       "sample_title": "Playwriting Group",
       "candidate_assets": []
-    },
-    {
-      "venue_key": "easttruckeeglenshireneighborhoodmapinlink|",
-      "venue_name": "East Truckee - Glenshire Neighborhood (map in link)",
-      "venue_city": "",
-      "count": 1,
-      "sample_event_id": "trumba-213709160",
-      "sample_title": "Glenshire Holiday Open Studio Tour",
-      "candidate_assets": [
-        {
-          "asset_idx": 117,
-          "asset_name": "Neighborhood Center of the Arts",
-          "asset_city": "Grass Valley",
-          "asset_category": "Arts Organizations",
-          "score": 22
-        },
-        {
-          "asset_idx": 541,
-          "asset_name": "Art Truckee",
-          "asset_city": "Truckee",
-          "asset_category": "Performance Spaces",
-          "score": 17
-        },
-        {
-          "asset_idx": 560,
-          "asset_name": "Salty Gebhardt Amphitheater -Truckee River Park",
-          "asset_city": "Truckee",
-          "asset_category": "Performance Spaces",
-          "score": 17
-        }
-      ]
     },
     {
       "venue_key": "sunday|",
