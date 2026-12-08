@@ -1,28 +1,19 @@
 {
-  "generated_at": "2026-12-07T20:30:12.071279+00:00",
+  "generated_at": "2026-12-08T19:18:20.956191+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 235,
-    "matched_events": 121,
-    "unmatched_events": 114,
+    "total_events": 238,
+    "matched_events": 122,
+    "unmatched_events": 116,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 20,
-    "matched_by_name_city_fuzzy": 95,
-    "upcoming_14d": 82
+    "matched_by_name_city_fuzzy": 96,
+    "upcoming_14d": 85
   },
   "unmatched_venues": [
-    {
-      "venue_key": "monday|nevadacity",
-      "venue_name": "Monday",
-      "venue_city": "Nevada City",
-      "count": 10,
-      "sample_event_id": "trumba-195322425",
-      "sample_title": "Nevada City Odd Fellows Open Mic",
-      "candidate_assets": []
-    },
     {
       "venue_key": "unknownvenue|grassvalley",
       "venue_name": "Unknown venue",
@@ -30,6 +21,15 @@
       "count": 9,
       "sample_event_id": "gvda-197068116",
       "sample_title": "Reluctant Reformers: Mary Hallock Foote and Julia Morgan in the Progressive Era by Mary-Jo Wainwright",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "monday|nevadacity",
+      "venue_name": "Monday",
+      "venue_city": "Nevada City",
+      "count": 9,
+      "sample_event_id": "trumba-208494274",
+      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -51,15 +51,6 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "tuesday|nevadacity",
-      "venue_name": "Tuesday",
-      "venue_city": "Nevada City",
-      "count": 6,
-      "sample_event_id": "trumba-208494270",
-      "sample_title": "175 | Land, People, Culture",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "wednesday|nevadacity",
       "venue_name": "Wednesday",
       "venue_city": "Nevada City",
@@ -72,8 +63,26 @@
       "venue_key": "thursday|nevadacity",
       "venue_name": "Thursday",
       "venue_city": "Nevada City",
-      "count": 5,
+      "count": 6,
       "sample_event_id": "trumba-208494272",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "saturday|grassvalley",
+      "venue_name": "Saturday",
+      "venue_city": "Grass Valley",
+      "count": 5,
+      "sample_event_id": "trumba-215109604",
+      "sample_title": "ASiF's HOLIDAY OPEN HOUSE & GIFTMAKING EXTRAVAGANZA",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "tuesday|nevadacity",
+      "venue_name": "Tuesday",
+      "venue_city": "Nevada City",
+      "count": 5,
+      "sample_event_id": "trumba-208494275",
       "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
@@ -134,15 +143,6 @@
           "score": 18
         }
       ]
-    },
-    {
-      "venue_key": "saturday|grassvalley",
-      "venue_name": "Saturday",
-      "venue_city": "Grass Valley",
-      "count": 4,
-      "sample_event_id": "trumba-214310493",
-      "sample_title": "Christmas at the Historic North Star House",
-      "candidate_assets": []
     },
     {
       "venue_key": "unknownvenue|nevadacity",
@@ -377,6 +377,37 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "booktownbooks|",
+      "venue_name": "Booktown Books",
+      "venue_city": "",
+      "count": 1,
+      "sample_event_id": "trumba-215029491",
+      "sample_title": "Opening Reception for The Rebel Darling Art Gallery",
+      "candidate_assets": [
+        {
+          "asset_idx": 162,
+          "asset_name": "Booktown Books",
+          "asset_city": "Grass Valley",
+          "asset_category": "Cultural Resources",
+          "score": 28
+        },
+        {
+          "asset_idx": 566,
+          "asset_name": "Word after Word Books",
+          "asset_city": "Truckee",
+          "asset_category": "Performance Spaces",
+          "score": 15
+        },
+        {
+          "asset_idx": 175,
+          "asset_name": "Hardy Books",
+          "asset_city": "Nevada City",
+          "asset_category": "Cultural Resources",
+          "score": 15
+        }
+      ]
+    },
+    {
       "venue_key": "sunday|",
       "venue_name": "Sunday",
       "venue_city": "",
@@ -429,6 +460,37 @@
       "sample_event_id": "trumba-214858372",
       "sample_title": "Kids’ Winter Collage",
       "candidate_assets": []
+    },
+    {
+      "venue_key": "alibitruckee|",
+      "venue_name": "Alibi Truckee",
+      "venue_city": "",
+      "count": 1,
+      "sample_event_id": "trumba-215163790",
+      "sample_title": "Next Stop Comedy at Alibi Truckee",
+      "candidate_assets": [
+        {
+          "asset_idx": 541,
+          "asset_name": "Art Truckee",
+          "asset_city": "Truckee",
+          "asset_category": "Performance Spaces",
+          "score": 17
+        },
+        {
+          "asset_idx": 560,
+          "asset_name": "Salty Gebhardt Amphitheater -Truckee River Park",
+          "asset_city": "Truckee",
+          "asset_category": "Performance Spaces",
+          "score": 17
+        },
+        {
+          "asset_idx": 565,
+          "asset_name": "Truckee Community Theater",
+          "asset_city": "Truckee",
+          "asset_category": "Performance Spaces",
+          "score": 17
+        }
+      ]
     },
     {
       "venue_key": "atelier|",
