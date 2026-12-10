@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T22:03:32.448749+00:00",
+  "generated_at": "2026-12-10T23:44:56.926029+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 240,
+    "total_events": 239,
     "matched_events": 123,
-    "unmatched_events": 117,
+    "unmatched_events": 116,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 20,
     "matched_by_name_city_fuzzy": 97,
-    "upcoming_14d": 87
+    "upcoming_14d": 86
   },
   "unmatched_venues": [
     {
@@ -24,6 +24,15 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "saturday|nevadacity",
+      "venue_name": "Saturday",
+      "venue_city": "Nevada City",
+      "count": 9,
+      "sample_event_id": "trumba-213116097",
+      "sample_title": "Glassblowing for Beginners – Make a Paperweight",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "monday|nevadacity",
       "venue_name": "Monday",
       "venue_city": "Nevada City",
@@ -33,30 +42,12 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "saturday|nevadacity",
-      "venue_name": "Saturday",
-      "venue_city": "Nevada City",
-      "count": 8,
-      "sample_event_id": "trumba-213116097",
-      "sample_title": "Glassblowing for Beginners – Make a Paperweight",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "ctcclassroom|nevadacity",
       "venue_name": "CTC Classroom",
       "venue_city": "Nevada City",
       "count": 7,
       "sample_event_id": "libcal-LibCal-20247-16035875-20260316",
       "sample_title": "Ukulele for the People",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "thursday|nevadacity",
-      "venue_name": "Thursday",
-      "venue_city": "Nevada City",
-      "count": 6,
-      "sample_event_id": "trumba-208494272",
-      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -118,6 +109,15 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "thursday|nevadacity",
+      "venue_name": "Thursday",
+      "venue_city": "Nevada City",
+      "count": 5,
+      "sample_event_id": "trumba-208494277",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "axisgallery|nevadacounty",
       "venue_name": "Axis Gallery",
       "venue_city": "Nevada County",
@@ -145,6 +145,15 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "sunday|nevadacity",
+      "venue_name": "Sunday",
+      "venue_city": "Nevada City",
+      "count": 4,
+      "sample_event_id": "trumba-209752850",
+      "sample_title": "Gremlins (1984)",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "unknownvenue|nevadacity",
       "venue_name": "Unknown venue",
       "venue_city": "Nevada City",
@@ -160,15 +169,6 @@
       "count": 3,
       "sample_event_id": "trumba-213040734",
       "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "sunday|nevadacity",
-      "venue_name": "Sunday",
-      "venue_city": "Nevada City",
-      "count": 3,
-      "sample_event_id": "trumba-209752850",
-      "sample_title": "Gremlins (1984)",
       "candidate_assets": []
     },
     {
@@ -196,15 +196,6 @@
       "count": 2,
       "sample_event_id": "gvda-191631909",
       "sample_title": "Cars and coffee grass valley",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "goldiesartbar|",
-      "venue_name": "Goldie's Art Bar",
-      "venue_city": "",
-      "count": 2,
-      "sample_event_id": "trumba-214858371",
-      "sample_title": "Kids' Animal Collage",
       "candidate_assets": []
     },
     {
