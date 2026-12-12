@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-12T00:09:23.270689+00:00",
+  "generated_at": "2026-12-12T22:54:48.719981+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 235,
-    "matched_events": 120,
-    "unmatched_events": 115,
+    "total_events": 229,
+    "matched_events": 119,
+    "unmatched_events": 110,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 20,
-    "matched_by_name_city_fuzzy": 94,
-    "upcoming_14d": 82
+    "matched_by_name_city_fuzzy": 93,
+    "upcoming_14d": 76
   },
   "unmatched_venues": [
     {
       "venue_key": "monday|nevadacity",
       "venue_name": "Monday",
       "venue_city": "Nevada City",
-      "count": 10,
+      "count": 11,
       "sample_event_id": "trumba-208494274",
       "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
@@ -33,15 +33,6 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "saturday|nevadacity",
-      "venue_name": "Saturday",
-      "venue_city": "Nevada City",
-      "count": 9,
-      "sample_event_id": "trumba-213116097",
-      "sample_title": "Glassblowing for Beginners – Make a Paperweight",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "ctcclassroom|nevadacity",
       "venue_name": "CTC Classroom",
       "venue_city": "Nevada City",
@@ -51,52 +42,21 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "mcknightcrossingshoppingcenter|",
-      "venue_name": "McKnight crossing shopping center",
-      "venue_city": "",
-      "count": 5,
-      "sample_event_id": "trumba-191631947",
-      "sample_title": "Cars and coffee grass valley",
-      "candidate_assets": [
-        {
-          "asset_idx": 455,
-          "asset_name": "Pine Street Crossing at Nevada City",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        },
-        {
-          "asset_idx": 459,
-          "asset_name": "Purdon Crossing Bridge",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        },
-        {
-          "asset_idx": 469,
-          "asset_name": "Edwards Crossing Bridge",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        }
-      ]
-    },
-    {
-      "venue_key": "saturday|grassvalley",
-      "venue_name": "Saturday",
-      "venue_city": "Grass Valley",
-      "count": 5,
-      "sample_event_id": "trumba-215109604",
-      "sample_title": "ASiF's HOLIDAY OPEN HOUSE & GIFTMAKING EXTRAVAGANZA",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "tuesday|nevadacity",
       "venue_name": "Tuesday",
       "venue_city": "Nevada City",
-      "count": 5,
+      "count": 7,
       "sample_event_id": "trumba-208494275",
       "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "saturday|nevadacity",
+      "venue_name": "Saturday",
+      "venue_city": "Nevada City",
+      "count": 6,
+      "sample_event_id": "trumba-213553355",
+      "sample_title": "LeGacy Presents \"Little Women\"",
       "candidate_assets": []
     },
     {
@@ -136,6 +96,15 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "saturday|grassvalley",
+      "venue_name": "Saturday",
+      "venue_city": "Grass Valley",
+      "count": 4,
+      "sample_event_id": "trumba-214310493",
+      "sample_title": "Christmas at the Historic North Star House",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "sunday|nevadacity",
       "venue_name": "Sunday",
       "venue_city": "Nevada City",
@@ -143,6 +112,37 @@
       "sample_event_id": "trumba-209752850",
       "sample_title": "Gremlins (1984)",
       "candidate_assets": []
+    },
+    {
+      "venue_key": "mcknightcrossingshoppingcenter|",
+      "venue_name": "McKnight crossing shopping center",
+      "venue_city": "",
+      "count": 4,
+      "sample_event_id": "trumba-191631948",
+      "sample_title": "Cars and coffee grass valley",
+      "candidate_assets": [
+        {
+          "asset_idx": 455,
+          "asset_name": "Pine Street Crossing at Nevada City",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        },
+        {
+          "asset_idx": 459,
+          "asset_name": "Purdon Crossing Bridge",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        },
+        {
+          "asset_idx": 469,
+          "asset_name": "Edwards Crossing Bridge",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        }
+      ]
     },
     {
       "venue_key": "unknownvenue|nevadacity",
@@ -188,63 +188,6 @@
       "sample_event_id": "gvda-191631909",
       "sample_title": "Cars and coffee grass valley",
       "candidate_assets": []
-    },
-    {
-      "venue_key": "friday|grassvalley",
-      "venue_name": "Friday",
-      "venue_city": "Grass Valley",
-      "count": 2,
-      "sample_event_id": "trumba-213040735",
-      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "friday|",
-      "venue_name": "Friday",
-      "venue_city": "",
-      "count": 2,
-      "sample_event_id": "trumba-195220570",
-      "sample_title": "58th Annual Cornish Christmas",
-      "candidate_assets": [
-        {
-          "asset_idx": 236,
-          "asset_name": "First Friday Art Walk",
-          "asset_city": "Nevada City",
-          "asset_category": "Fairs & Festivals",
-          "score": 16
-        }
-      ]
-    },
-    {
-      "venue_key": "nevadaunionhighschooldonbaggetttheater|",
-      "venue_name": "Nevada Union High School Don Baggett Theater",
-      "venue_city": "",
-      "count": 2,
-      "sample_event_id": "trumba-213769201",
-      "sample_title": "The Nutcracker",
-      "candidate_assets": [
-        {
-          "asset_idx": 192,
-          "asset_name": "Nevada Union High School",
-          "asset_city": "Grass Valley",
-          "asset_category": "Cultural Resources",
-          "score": 46
-        },
-        {
-          "asset_idx": 193,
-          "asset_name": "Nevada Union High School Library",
-          "asset_city": "Grass Valley",
-          "asset_category": "Cultural Resources",
-          "score": 46
-        },
-        {
-          "asset_idx": 600,
-          "asset_name": "Miner statue -- Nevada Union High School",
-          "asset_city": "Grass Valley",
-          "asset_category": "Public Art",
-          "score": 46
-        }
-      ]
     },
     {
       "venue_key": "membershomes|",
@@ -399,6 +342,37 @@
       ]
     },
     {
+      "venue_key": "nevadaunionhighschooldonbaggetttheater|",
+      "venue_name": "Nevada Union High School Don Baggett Theater",
+      "venue_city": "",
+      "count": 1,
+      "sample_event_id": "trumba-213769202",
+      "sample_title": "The Nutcracker",
+      "candidate_assets": [
+        {
+          "asset_idx": 192,
+          "asset_name": "Nevada Union High School",
+          "asset_city": "Grass Valley",
+          "asset_category": "Cultural Resources",
+          "score": 46
+        },
+        {
+          "asset_idx": 193,
+          "asset_name": "Nevada Union High School Library",
+          "asset_city": "Grass Valley",
+          "asset_category": "Cultural Resources",
+          "score": 46
+        },
+        {
+          "asset_idx": 600,
+          "asset_name": "Miner statue -- Nevada Union High School",
+          "asset_city": "Grass Valley",
+          "asset_category": "Public Art",
+          "score": 46
+        }
+      ]
+    },
+    {
       "venue_key": "sunday|",
       "venue_name": "Sunday",
       "venue_city": "",
@@ -451,6 +425,32 @@
       "sample_event_id": "trumba-214858372",
       "sample_title": "Kids’ Winter Collage",
       "candidate_assets": []
+    },
+    {
+      "venue_key": "friday|grassvalley",
+      "venue_name": "Friday",
+      "venue_city": "Grass Valley",
+      "count": 1,
+      "sample_event_id": "trumba-213040738",
+      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "friday|",
+      "venue_name": "Friday",
+      "venue_city": "",
+      "count": 1,
+      "sample_event_id": "trumba-195220571",
+      "sample_title": "58th Annual Cornish Christmas",
+      "candidate_assets": [
+        {
+          "asset_idx": 236,
+          "asset_name": "First Friday Art Walk",
+          "asset_city": "Nevada City",
+          "asset_category": "Fairs & Festivals",
+          "score": 16
+        }
+      ]
     },
     {
       "venue_key": "alibitruckee|",
