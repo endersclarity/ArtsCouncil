@@ -1,19 +1,28 @@
 {
-  "generated_at": "2026-12-10T23:44:56.926029+00:00",
+  "generated_at": "2026-12-12T00:09:23.270689+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 239,
-    "matched_events": 123,
-    "unmatched_events": 116,
+    "total_events": 235,
+    "matched_events": 120,
+    "unmatched_events": 115,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 20,
-    "matched_by_name_city_fuzzy": 97,
-    "upcoming_14d": 86
+    "matched_by_name_city_fuzzy": 94,
+    "upcoming_14d": 82
   },
   "unmatched_venues": [
+    {
+      "venue_key": "monday|nevadacity",
+      "venue_name": "Monday",
+      "venue_city": "Nevada City",
+      "count": 10,
+      "sample_event_id": "trumba-208494274",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
     {
       "venue_key": "unknownvenue|grassvalley",
       "venue_name": "Unknown venue",
@@ -30,15 +39,6 @@
       "count": 9,
       "sample_event_id": "trumba-213116097",
       "sample_title": "Glassblowing for Beginners – Make a Paperweight",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "monday|nevadacity",
-      "venue_name": "Monday",
-      "venue_city": "Nevada City",
-      "count": 9,
-      "sample_event_id": "trumba-208494274",
-      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -136,15 +136,6 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "unknownvenue|truckee",
-      "venue_name": "Unknown venue",
-      "venue_city": "Truckee",
-      "count": 4,
-      "sample_event_id": "gvda-173596655",
-      "sample_title": "STEAM Exploration Saturdays",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "sunday|nevadacity",
       "venue_name": "Sunday",
       "venue_city": "Nevada City",
@@ -163,12 +154,12 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "thursday|grassvalley",
-      "venue_name": "Thursday",
-      "venue_city": "Grass Valley",
+      "venue_key": "unknownvenue|truckee",
+      "venue_name": "Unknown venue",
+      "venue_city": "Truckee",
       "count": 3,
-      "sample_event_id": "trumba-213040734",
-      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
+      "sample_event_id": "gvda-173596655",
+      "sample_title": "STEAM Exploration Saturdays",
       "candidate_assets": []
     },
     {
@@ -262,6 +253,15 @@
       "count": 2,
       "sample_event_id": "trumba-183038870",
       "sample_title": "Playwriting Group",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "thursday|grassvalley",
+      "venue_name": "Thursday",
+      "venue_city": "Grass Valley",
+      "count": 2,
+      "sample_event_id": "trumba-213040737",
+      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
       "candidate_assets": []
     },
     {
