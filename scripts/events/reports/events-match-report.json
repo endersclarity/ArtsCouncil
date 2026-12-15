@@ -1,28 +1,19 @@
 {
-  "generated_at": "2026-12-13T22:35:25.513669+00:00",
+  "generated_at": "2026-12-15T03:11:47.224844+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 223,
-    "matched_events": 119,
-    "unmatched_events": 104,
+    "total_events": 219,
+    "matched_events": 120,
+    "unmatched_events": 99,
     "matched_by_pid": 0,
-    "matched_by_alias": 6,
+    "matched_by_alias": 7,
     "matched_by_name_city": 20,
     "matched_by_name_city_fuzzy": 93,
-    "upcoming_14d": 70
+    "upcoming_14d": 66
   },
   "unmatched_venues": [
-    {
-      "venue_key": "monday|nevadacity",
-      "venue_name": "Monday",
-      "venue_city": "Nevada City",
-      "count": 11,
-      "sample_event_id": "trumba-208494274",
-      "sample_title": "175 | Land, People, Culture",
-      "candidate_assets": []
-    },
     {
       "venue_key": "unknownvenue|grassvalley",
       "venue_name": "Unknown venue",
@@ -51,6 +42,15 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "monday|nevadacity",
+      "venue_name": "Monday",
+      "venue_city": "Nevada City",
+      "count": 7,
+      "sample_event_id": "trumba-208494279",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "wednesday|nevadacity",
       "venue_name": "Wednesday",
       "venue_city": "Nevada City",
@@ -63,7 +63,7 @@
       "venue_key": "thursday|nevadacity",
       "venue_name": "Thursday",
       "venue_city": "Nevada City",
-      "count": 5,
+      "count": 6,
       "sample_event_id": "trumba-208494277",
       "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
@@ -93,15 +93,6 @@
       "count": 4,
       "sample_event_id": "libcal-LibCal-20247-15952664-20260317",
       "sample_title": "English Language Class",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "sunday|nevadacity",
-      "venue_name": "Sunday",
-      "venue_city": "Nevada City",
-      "count": 4,
-      "sample_event_id": "trumba-209752850",
-      "sample_title": "Gremlins (1984)",
       "candidate_assets": []
     },
     {
@@ -154,6 +145,24 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "membershomes|",
+      "venue_name": "Members homes",
+      "venue_city": "",
+      "count": 3,
+      "sample_event_id": "trumba-183038870",
+      "sample_title": "Playwriting Group",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "sunday|nevadacity",
+      "venue_name": "Sunday",
+      "venue_city": "Nevada City",
+      "count": 3,
+      "sample_event_id": "trumba-209752857",
+      "sample_title": "Playtime (1967)",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "meetingroom|pennvalley",
       "venue_name": "Meeting Room",
       "venue_city": "Penn Valley",
@@ -178,15 +187,6 @@
       "count": 2,
       "sample_event_id": "gvda-191631909",
       "sample_title": "Cars and coffee grass valley",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "membershomes|",
-      "venue_name": "Members homes",
-      "venue_city": "",
-      "count": 2,
-      "sample_event_id": "trumba-183038870",
-      "sample_title": "Playwriting Group",
       "candidate_assets": []
     },
     {
@@ -299,24 +299,6 @@
       "count": 1,
       "sample_event_id": "gvda-183038851",
       "sample_title": "Playwriting Group",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "darkhosecoffee|truckee",
-      "venue_name": "Dark Hose Coffee",
-      "venue_city": "Truckee",
-      "count": 1,
-      "sample_event_id": "trumba-116325482",
-      "sample_title": "Word Jam",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "sunday|grassvalley",
-      "venue_name": "Sunday",
-      "venue_city": "Grass Valley",
-      "count": 1,
-      "sample_event_id": "trumba-213278407",
-      "sample_title": "Happy Holidays Concerts",
       "candidate_assets": []
     },
     {
