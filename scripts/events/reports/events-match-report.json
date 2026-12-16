@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-15T03:11:47.224844+00:00",
+  "generated_at": "2026-12-16T02:48:05.430555+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 219,
-    "matched_events": 120,
-    "unmatched_events": 99,
+    "total_events": 216,
+    "matched_events": 121,
+    "unmatched_events": 95,
     "matched_by_pid": 0,
     "matched_by_alias": 7,
     "matched_by_name_city": 20,
-    "matched_by_name_city_fuzzy": 93,
-    "upcoming_14d": 66
+    "matched_by_name_city_fuzzy": 94,
+    "upcoming_14d": 63
   },
   "unmatched_venues": [
     {
@@ -30,15 +30,6 @@
       "count": 7,
       "sample_event_id": "libcal-LibCal-20247-16035875-20260316",
       "sample_title": "Ukulele for the People",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "tuesday|nevadacity",
-      "venue_name": "Tuesday",
-      "venue_city": "Nevada City",
-      "count": 7,
-      "sample_event_id": "trumba-208494275",
-      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -75,6 +66,15 @@
       "count": 5,
       "sample_event_id": "trumba-214598946",
       "sample_title": "Holiday Jazz and Blues Show & Fund Raiser",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "tuesday|nevadacity",
+      "venue_name": "Tuesday",
+      "venue_city": "Nevada City",
+      "count": 5,
+      "sample_event_id": "trumba-208494280",
+      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -299,24 +299,6 @@
       "count": 1,
       "sample_event_id": "gvda-183038851",
       "sample_title": "Playwriting Group",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "tuesday|",
-      "venue_name": "Tuesday",
-      "venue_city": "",
-      "count": 1,
-      "sample_event_id": "trumba-213116143",
-      "sample_title": "Glassblowing Experience 30-minute Taster Sessions – Make a Holiday Ornament",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "oddfellowshall|",
-      "venue_name": "Odd Fellows Hall",
-      "venue_city": "",
-      "count": 1,
-      "sample_event_id": "trumba-191712440",
-      "sample_title": "Spring Street Swing Out",
       "candidate_assets": []
     },
     {
