@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T17:46:44.985900+00:00",
+  "generated_at": "2026-12-17T13:58:33.384159+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 216,
+    "total_events": 215,
     "matched_events": 121,
-    "unmatched_events": 95,
+    "unmatched_events": 94,
     "matched_by_pid": 0,
     "matched_by_alias": 7,
     "matched_by_name_city": 20,
     "matched_by_name_city_fuzzy": 94,
-    "upcoming_14d": 63
+    "upcoming_14d": 62
   },
   "unmatched_venues": [
     {
@@ -51,12 +51,12 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "wednesday|nevadacity",
-      "venue_name": "Wednesday",
+      "venue_key": "saturday|nevadacity",
+      "venue_name": "Saturday",
       "venue_city": "Nevada City",
-      "count": 5,
-      "sample_event_id": "trumba-213203410",
-      "sample_title": "Glassblowing Open Lab",
+      "count": 6,
+      "sample_event_id": "trumba-214598946",
+      "sample_title": "Holiday Jazz and Blues Show & Fund Raiser",
       "candidate_assets": []
     },
     {
@@ -91,15 +91,6 @@
       ]
     },
     {
-      "venue_key": "saturday|nevadacity",
-      "venue_name": "Saturday",
-      "venue_city": "Nevada City",
-      "count": 5,
-      "sample_event_id": "trumba-214598946",
-      "sample_title": "Holiday Jazz and Blues Show & Fund Raiser",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "tuesday|nevadacity",
       "venue_name": "Tuesday",
       "venue_city": "Nevada City",
@@ -127,6 +118,15 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "wednesday|nevadacity",
+      "venue_name": "Wednesday",
+      "venue_city": "Nevada City",
+      "count": 4,
+      "sample_event_id": "trumba-208494281",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "unknownvenue|nevadacity",
       "venue_name": "Unknown venue",
       "venue_city": "Nevada City",
@@ -142,15 +142,6 @@
       "count": 3,
       "sample_event_id": "gvda-173596655",
       "sample_title": "STEAM Exploration Saturdays",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "membershomes|",
-      "venue_name": "Members homes",
-      "venue_city": "",
-      "count": 3,
-      "sample_event_id": "trumba-183038870",
-      "sample_title": "Playwriting Group",
       "candidate_assets": []
     },
     {
@@ -230,6 +221,46 @@
       ]
     },
     {
+      "venue_key": "membershomes|",
+      "venue_name": "Members homes",
+      "venue_city": "",
+      "count": 2,
+      "sample_event_id": "trumba-183038871",
+      "sample_title": "Playwriting Group",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "lucchesivineyards|",
+      "venue_name": "Lucchesi Vineyards",
+      "venue_city": "",
+      "count": 2,
+      "sample_event_id": "trumba-213299389",
+      "sample_title": "So Cozy Craft Time: Learn to Knit",
+      "candidate_assets": [
+        {
+          "asset_idx": 549,
+          "asset_name": "Lucchesi Vineyards & Winery",
+          "asset_city": "Grass Valley",
+          "asset_category": "Performance Spaces",
+          "score": 29
+        },
+        {
+          "asset_idx": 293,
+          "asset_name": "Lucchesi Vineyards Tasting Room",
+          "asset_city": "Grass Valley",
+          "asset_category": "Galleries & Museums",
+          "score": 29
+        },
+        {
+          "asset_idx": 42,
+          "asset_name": "Lucchesi Vineyards Tasting Room",
+          "asset_city": "Grass Valley",
+          "asset_category": "Eat, Drink & Stay",
+          "score": 29
+        }
+      ]
+    },
+    {
       "venue_key": "suttercreektheatre|nevadacounty",
       "venue_name": "Sutter Creek Theatre",
       "venue_city": "Nevada County",
@@ -299,15 +330,6 @@
       "count": 1,
       "sample_event_id": "gvda-183038851",
       "sample_title": "Playwriting Group",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "goldiesartbar|grassvalley",
-      "venue_name": "Goldie's Art Bar",
-      "venue_city": "Grass Valley",
-      "count": 1,
-      "sample_event_id": "trumba-214858372",
-      "sample_title": "Kids’ Winter Collage",
       "candidate_assets": []
     },
     {
@@ -421,37 +443,6 @@
           "asset_city": "",
           "asset_category": "Historic Landmarks",
           "score": 18
-        }
-      ]
-    },
-    {
-      "venue_key": "lucchesivineyards|",
-      "venue_name": "Lucchesi Vineyards",
-      "venue_city": "",
-      "count": 1,
-      "sample_event_id": "trumba-213299389",
-      "sample_title": "So Cozy Craft Time: Learn to Knit",
-      "candidate_assets": [
-        {
-          "asset_idx": 549,
-          "asset_name": "Lucchesi Vineyards & Winery",
-          "asset_city": "Grass Valley",
-          "asset_category": "Performance Spaces",
-          "score": 29
-        },
-        {
-          "asset_idx": 293,
-          "asset_name": "Lucchesi Vineyards Tasting Room",
-          "asset_city": "Grass Valley",
-          "asset_category": "Galleries & Museums",
-          "score": 29
-        },
-        {
-          "asset_idx": 42,
-          "asset_name": "Lucchesi Vineyards Tasting Room",
-          "asset_city": "Grass Valley",
-          "asset_category": "Eat, Drink & Stay",
-          "score": 29
         }
       ]
     }
