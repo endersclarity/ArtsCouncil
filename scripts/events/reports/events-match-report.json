@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T13:58:33.384159+00:00",
+  "generated_at": "2026-12-18T13:39:13.405610+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 215,
-    "matched_events": 121,
-    "unmatched_events": 94,
+    "total_events": 213,
+    "matched_events": 120,
+    "unmatched_events": 93,
     "matched_by_pid": 0,
-    "matched_by_alias": 7,
+    "matched_by_alias": 6,
     "matched_by_name_city": 20,
     "matched_by_name_city_fuzzy": 94,
-    "upcoming_14d": 62
+    "upcoming_14d": 60
   },
   "unmatched_venues": [
     {
@@ -38,15 +38,6 @@
       "venue_city": "Nevada City",
       "count": 7,
       "sample_event_id": "trumba-208494279",
-      "sample_title": "175 | Land, People, Culture",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "thursday|nevadacity",
-      "venue_name": "Thursday",
-      "venue_city": "Nevada City",
-      "count": 6,
-      "sample_event_id": "trumba-208494277",
       "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
@@ -100,6 +91,15 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "thursday|nevadacity",
+      "venue_name": "Thursday",
+      "venue_city": "Nevada City",
+      "count": 5,
+      "sample_event_id": "trumba-208494282",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "axisgallery|nevadacounty",
       "venue_name": "Axis Gallery",
       "venue_city": "Nevada County",
@@ -145,6 +145,37 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "seventhdayadventistchurch|",
+      "venue_name": "Seventh-day Adventist Church",
+      "venue_city": "",
+      "count": 3,
+      "sample_event_id": "trumba-205229869",
+      "sample_title": "Sierra Master Chorale and Orchestra presented by InConcert Sierra",
+      "candidate_assets": [
+        {
+          "asset_idx": 349,
+          "asset_name": "Saint Paul Lutheran Church Site",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 16
+        },
+        {
+          "asset_idx": 373,
+          "asset_name": "Emmanuel Episcopal Church",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 16
+        },
+        {
+          "asset_idx": 407,
+          "asset_name": "Saint Canice Catholic Church",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 16
+        }
+      ]
+    },
+    {
       "venue_key": "sunday|nevadacity",
       "venue_name": "Sunday",
       "venue_city": "Nevada City",
@@ -179,46 +210,6 @@
       "sample_event_id": "gvda-191631909",
       "sample_title": "Cars and coffee grass valley",
       "candidate_assets": []
-    },
-    {
-      "venue_key": "thursday|grassvalley",
-      "venue_name": "Thursday",
-      "venue_city": "Grass Valley",
-      "count": 2,
-      "sample_event_id": "trumba-213040737",
-      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "seventhdayadventistchurch|",
-      "venue_name": "Seventh-day Adventist Church",
-      "venue_city": "",
-      "count": 2,
-      "sample_event_id": "trumba-205229869",
-      "sample_title": "Sierra Master Chorale and Orchestra presented by InConcert Sierra",
-      "candidate_assets": [
-        {
-          "asset_idx": 349,
-          "asset_name": "Saint Paul Lutheran Church Site",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 16
-        },
-        {
-          "asset_idx": 373,
-          "asset_name": "Emmanuel Episcopal Church",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 16
-        },
-        {
-          "asset_idx": 407,
-          "asset_name": "Saint Canice Catholic Church",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 16
-        }
-      ]
     },
     {
       "venue_key": "membershomes|",
@@ -396,6 +387,15 @@
       "count": 1,
       "sample_event_id": "trumba-213040739",
       "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "thursday|grassvalley",
+      "venue_name": "Thursday",
+      "venue_city": "Grass Valley",
+      "count": 1,
+      "sample_event_id": "trumba-209759766",
+      "sample_title": "The Brothers Comatose: NYE 2026!",
       "candidate_assets": []
     },
     {
