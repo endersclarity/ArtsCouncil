@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T13:39:13.405610+00:00",
+  "generated_at": "2026-12-19T12:56:40.777416+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 213,
-    "matched_events": 120,
-    "unmatched_events": 93,
+    "total_events": 218,
+    "matched_events": 119,
+    "unmatched_events": 99,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 20,
-    "matched_by_name_city_fuzzy": 94,
-    "upcoming_14d": 60
+    "matched_by_name_city_fuzzy": 93,
+    "upcoming_14d": 65
   },
   "unmatched_venues": [
     {
@@ -24,6 +24,24 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "saturday|nevadacity",
+      "venue_name": "Saturday",
+      "venue_city": "Nevada City",
+      "count": 9,
+      "sample_event_id": "trumba-214598946",
+      "sample_title": "Holiday Jazz and Blues Show & Fund Raiser",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "monday|nevadacity",
+      "venue_name": "Monday",
+      "venue_city": "Nevada City",
+      "count": 8,
+      "sample_event_id": "trumba-208494279",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "ctcclassroom|nevadacity",
       "venue_name": "CTC Classroom",
       "venue_city": "Nevada City",
@@ -33,21 +51,12 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "monday|nevadacity",
-      "venue_name": "Monday",
+      "venue_key": "sunday|nevadacity",
+      "venue_name": "Sunday",
       "venue_city": "Nevada City",
       "count": 7,
-      "sample_event_id": "trumba-208494279",
-      "sample_title": "175 | Land, People, Culture",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "saturday|nevadacity",
-      "venue_name": "Saturday",
-      "venue_city": "Nevada City",
-      "count": 6,
-      "sample_event_id": "trumba-214598946",
-      "sample_title": "Holiday Jazz and Blues Show & Fund Raiser",
+      "sample_event_id": "trumba-209752857",
+      "sample_title": "Playtime (1967)",
       "candidate_assets": []
     },
     {
@@ -174,15 +183,6 @@
           "score": 16
         }
       ]
-    },
-    {
-      "venue_key": "sunday|nevadacity",
-      "venue_name": "Sunday",
-      "venue_city": "Nevada City",
-      "count": 3,
-      "sample_event_id": "trumba-209752857",
-      "sample_title": "Playtime (1967)",
-      "candidate_assets": []
     },
     {
       "venue_key": "meetingroom|pennvalley",
@@ -324,63 +324,6 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "friday|grassvalley",
-      "venue_name": "Friday",
-      "venue_city": "Grass Valley",
-      "count": 1,
-      "sample_event_id": "trumba-213040738",
-      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "friday|",
-      "venue_name": "Friday",
-      "venue_city": "",
-      "count": 1,
-      "sample_event_id": "trumba-195220571",
-      "sample_title": "58th Annual Cornish Christmas",
-      "candidate_assets": [
-        {
-          "asset_idx": 236,
-          "asset_name": "First Friday Art Walk",
-          "asset_city": "Nevada City",
-          "asset_category": "Fairs & Festivals",
-          "score": 16
-        }
-      ]
-    },
-    {
-      "venue_key": "alibitruckee|",
-      "venue_name": "Alibi Truckee",
-      "venue_city": "",
-      "count": 1,
-      "sample_event_id": "trumba-215163790",
-      "sample_title": "Next Stop Comedy at Alibi Truckee",
-      "candidate_assets": [
-        {
-          "asset_idx": 541,
-          "asset_name": "Art Truckee",
-          "asset_city": "Truckee",
-          "asset_category": "Performance Spaces",
-          "score": 17
-        },
-        {
-          "asset_idx": 560,
-          "asset_name": "Salty Gebhardt Amphitheater -Truckee River Park",
-          "asset_city": "Truckee",
-          "asset_category": "Performance Spaces",
-          "score": 17
-        },
-        {
-          "asset_idx": 565,
-          "asset_name": "Truckee Community Theater",
-          "asset_city": "Truckee",
-          "asset_category": "Performance Spaces",
-          "score": 17
-        }
-      ]
-    },
-    {
       "venue_key": "saturday|grassvalley",
       "venue_name": "Saturday",
       "venue_city": "Grass Valley",
@@ -388,6 +331,37 @@
       "sample_event_id": "trumba-213040739",
       "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
       "candidate_assets": []
+    },
+    {
+      "venue_key": "kidzonechildrensmuseum|",
+      "venue_name": "KidZone Children’s Museum",
+      "venue_city": "",
+      "count": 1,
+      "sample_event_id": "trumba-215664647",
+      "sample_title": "Snow Science Field Camp - Grades 3-5",
+      "candidate_assets": [
+        {
+          "asset_idx": 282,
+          "asset_name": "Emigrant Trail Museum",
+          "asset_city": "Truckee",
+          "asset_category": "Galleries & Museums",
+          "score": 16
+        },
+        {
+          "asset_idx": 285,
+          "asset_name": "Grass Roots Antique Tool Museum",
+          "asset_city": "Nevada City",
+          "asset_category": "Galleries & Museums",
+          "score": 16
+        },
+        {
+          "asset_idx": 297,
+          "asset_name": "Narrow Gauge Railroad Museum",
+          "asset_city": "Nevada City",
+          "asset_category": "Galleries & Museums",
+          "score": 16
+        }
+      ]
     },
     {
       "venue_key": "thursday|grassvalley",
