@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-19T12:56:40.777416+00:00",
+  "generated_at": "2026-12-20T13:02:26.092219+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 218,
+    "total_events": 215,
     "matched_events": 119,
-    "unmatched_events": 99,
+    "unmatched_events": 96,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 20,
     "matched_by_name_city_fuzzy": 93,
-    "upcoming_14d": 65
+    "upcoming_14d": 62
   },
   "unmatched_venues": [
     {
@@ -21,15 +21,6 @@
       "count": 9,
       "sample_event_id": "gvda-197068116",
       "sample_title": "Reluctant Reformers: Mary Hallock Foote and Julia Morgan in the Progressive Era by Mary-Jo Wainwright",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "saturday|nevadacity",
-      "venue_name": "Saturday",
-      "venue_city": "Nevada City",
-      "count": 9,
-      "sample_event_id": "trumba-214598946",
-      "sample_title": "Holiday Jazz and Blues Show & Fund Raiser",
       "candidate_assets": []
     },
     {
@@ -60,41 +51,19 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "mcknightcrossingshoppingcenter|",
-      "venue_name": "McKnight crossing shopping center",
-      "venue_city": "",
-      "count": 5,
-      "sample_event_id": "trumba-191631948",
-      "sample_title": "Cars and coffee grass valley",
-      "candidate_assets": [
-        {
-          "asset_idx": 455,
-          "asset_name": "Pine Street Crossing at Nevada City",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        },
-        {
-          "asset_idx": 459,
-          "asset_name": "Purdon Crossing Bridge",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        },
-        {
-          "asset_idx": 469,
-          "asset_name": "Edwards Crossing Bridge",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        }
-      ]
+      "venue_key": "saturday|nevadacity",
+      "venue_name": "Saturday",
+      "venue_city": "Nevada City",
+      "count": 7,
+      "sample_event_id": "trumba-213553359",
+      "sample_title": "LeGacy Presents \"Little Women\"",
+      "candidate_assets": []
     },
     {
       "venue_key": "tuesday|nevadacity",
       "venue_name": "Tuesday",
       "venue_city": "Nevada City",
-      "count": 5,
+      "count": 6,
       "sample_event_id": "trumba-208494280",
       "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
@@ -136,6 +105,37 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "mcknightcrossingshoppingcenter|",
+      "venue_name": "McKnight crossing shopping center",
+      "venue_city": "",
+      "count": 4,
+      "sample_event_id": "trumba-191631949",
+      "sample_title": "Cars and coffee grass valley",
+      "candidate_assets": [
+        {
+          "asset_idx": 455,
+          "asset_name": "Pine Street Crossing at Nevada City",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        },
+        {
+          "asset_idx": 459,
+          "asset_name": "Purdon Crossing Bridge",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        },
+        {
+          "asset_idx": 469,
+          "asset_name": "Edwards Crossing Bridge",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        }
+      ]
+    },
+    {
       "venue_key": "unknownvenue|nevadacity",
       "venue_name": "Unknown venue",
       "venue_city": "Nevada City",
@@ -152,37 +152,6 @@
       "sample_event_id": "gvda-173596655",
       "sample_title": "STEAM Exploration Saturdays",
       "candidate_assets": []
-    },
-    {
-      "venue_key": "seventhdayadventistchurch|",
-      "venue_name": "Seventh-day Adventist Church",
-      "venue_city": "",
-      "count": 3,
-      "sample_event_id": "trumba-205229869",
-      "sample_title": "Sierra Master Chorale and Orchestra presented by InConcert Sierra",
-      "candidate_assets": [
-        {
-          "asset_idx": 349,
-          "asset_name": "Saint Paul Lutheran Church Site",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 16
-        },
-        {
-          "asset_idx": 373,
-          "asset_name": "Emmanuel Episcopal Church",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 16
-        },
-        {
-          "asset_idx": 407,
-          "asset_name": "Saint Canice Catholic Church",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 16
-        }
-      ]
     },
     {
       "venue_key": "meetingroom|pennvalley",
@@ -210,6 +179,37 @@
       "sample_event_id": "gvda-191631909",
       "sample_title": "Cars and coffee grass valley",
       "candidate_assets": []
+    },
+    {
+      "venue_key": "seventhdayadventistchurch|",
+      "venue_name": "Seventh-day Adventist Church",
+      "venue_city": "",
+      "count": 2,
+      "sample_event_id": "trumba-205229870",
+      "sample_title": "Sierra Master Chorale and Orchestra presented by InConcert Sierra",
+      "candidate_assets": [
+        {
+          "asset_idx": 349,
+          "asset_name": "Saint Paul Lutheran Church Site",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 16
+        },
+        {
+          "asset_idx": 373,
+          "asset_name": "Emmanuel Episcopal Church",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 16
+        },
+        {
+          "asset_idx": 407,
+          "asset_name": "Saint Canice Catholic Church",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 16
+        }
+      ]
     },
     {
       "venue_key": "membershomes|",
@@ -324,15 +324,6 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "saturday|grassvalley",
-      "venue_name": "Saturday",
-      "venue_city": "Grass Valley",
-      "count": 1,
-      "sample_event_id": "trumba-213040739",
-      "sample_title": "ASiF's 18th Annual Smallworks Holiday Show Opening Reception",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "kidzonechildrensmuseum|",
       "venue_name": "KidZone Children’s Museum",
       "venue_city": "",
@@ -419,6 +410,15 @@
           "score": 18
         }
       ]
+    },
+    {
+      "venue_key": "oddfellowshall|",
+      "venue_name": "Odd Fellows Hall",
+      "venue_city": "",
+      "count": 1,
+      "sample_event_id": "trumba-191712441",
+      "sample_title": "Spring Street Swing Out",
+      "candidate_assets": []
     }
   ],
   "category_coverage": {
