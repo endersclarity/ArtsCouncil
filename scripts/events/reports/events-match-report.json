@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-22T14:47:47.895571+00:00",
+  "generated_at": "2026-12-23T14:39:15.164493+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 214,
-    "matched_events": 119,
+    "total_events": 215,
+    "matched_events": 120,
     "unmatched_events": 95,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 20,
-    "matched_by_name_city_fuzzy": 93,
-    "upcoming_14d": 61
+    "matched_by_name_city_fuzzy": 94,
+    "upcoming_14d": 62
   },
   "unmatched_venues": [
     {
@@ -51,15 +51,6 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "tuesday|nevadacity",
-      "venue_name": "Tuesday",
-      "venue_city": "Nevada City",
-      "count": 6,
-      "sample_event_id": "trumba-208494280",
-      "sample_title": "175 | Land, People, Culture",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "sunday|nevadacity",
       "venue_name": "Sunday",
       "venue_city": "Nevada City",
@@ -83,6 +74,15 @@
       "venue_city": "Nevada City",
       "count": 5,
       "sample_event_id": "trumba-208494281",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "tuesday|nevadacity",
+      "venue_name": "Tuesday",
+      "venue_city": "Nevada City",
+      "count": 5,
+      "sample_event_id": "trumba-208494285",
       "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
@@ -319,6 +319,37 @@
           "asset_name": "Narrow Gauge Railroad Museum",
           "asset_city": "Nevada City",
           "asset_category": "Galleries & Museums",
+          "score": 16
+        }
+      ]
+    },
+    {
+      "venue_key": "peacelutheranchurch|",
+      "venue_name": "PEACE LUTHERAN CHURCH",
+      "venue_city": "",
+      "count": 1,
+      "sample_event_id": "trumba-216116187",
+      "sample_title": "A Very Special News Year's Eve Concert",
+      "candidate_assets": [
+        {
+          "asset_idx": 349,
+          "asset_name": "Saint Paul Lutheran Church Site",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 28
+        },
+        {
+          "asset_idx": 373,
+          "asset_name": "Emmanuel Episcopal Church",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 16
+        },
+        {
+          "asset_idx": 407,
+          "asset_name": "Saint Canice Catholic Church",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
           "score": 16
         }
       ]
