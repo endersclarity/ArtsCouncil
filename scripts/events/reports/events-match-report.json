@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-23T14:39:15.164493+00:00",
+  "generated_at": "2026-12-24T14:38:39.946098+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 215,
+    "total_events": 216,
     "matched_events": 120,
-    "unmatched_events": 95,
+    "unmatched_events": 96,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 20,
     "matched_by_name_city_fuzzy": 94,
-    "upcoming_14d": 62
+    "upcoming_14d": 63
   },
   "unmatched_venues": [
     {
@@ -69,13 +69,35 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "wednesday|nevadacity",
-      "venue_name": "Wednesday",
-      "venue_city": "Nevada City",
+      "venue_key": "mcknightcrossingshoppingcenter|",
+      "venue_name": "McKnight crossing shopping center",
+      "venue_city": "",
       "count": 5,
-      "sample_event_id": "trumba-208494281",
-      "sample_title": "175 | Land, People, Culture",
-      "candidate_assets": []
+      "sample_event_id": "trumba-191631949",
+      "sample_title": "Cars and coffee grass valley",
+      "candidate_assets": [
+        {
+          "asset_idx": 455,
+          "asset_name": "Pine Street Crossing at Nevada City",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        },
+        {
+          "asset_idx": 459,
+          "asset_name": "Purdon Crossing Bridge",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        },
+        {
+          "asset_idx": 469,
+          "asset_name": "Edwards Crossing Bridge",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        }
+      ]
     },
     {
       "venue_key": "tuesday|nevadacity",
@@ -105,35 +127,13 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "mcknightcrossingshoppingcenter|",
-      "venue_name": "McKnight crossing shopping center",
-      "venue_city": "",
+      "venue_key": "wednesday|nevadacity",
+      "venue_name": "Wednesday",
+      "venue_city": "Nevada City",
       "count": 4,
-      "sample_event_id": "trumba-191631949",
-      "sample_title": "Cars and coffee grass valley",
-      "candidate_assets": [
-        {
-          "asset_idx": 455,
-          "asset_name": "Pine Street Crossing at Nevada City",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        },
-        {
-          "asset_idx": 459,
-          "asset_name": "Purdon Crossing Bridge",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        },
-        {
-          "asset_idx": 469,
-          "asset_name": "Edwards Crossing Bridge",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        }
-      ]
+      "sample_event_id": "trumba-208494286",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
     },
     {
       "venue_key": "unknownvenue|nevadacity",
@@ -152,6 +152,37 @@
       "sample_event_id": "gvda-173596655",
       "sample_title": "STEAM Exploration Saturdays",
       "candidate_assets": []
+    },
+    {
+      "venue_key": "lucchesivineyards|",
+      "venue_name": "Lucchesi Vineyards",
+      "venue_city": "",
+      "count": 3,
+      "sample_event_id": "trumba-213299389",
+      "sample_title": "So Cozy Craft Time: Learn to Knit",
+      "candidate_assets": [
+        {
+          "asset_idx": 549,
+          "asset_name": "Lucchesi Vineyards & Winery",
+          "asset_city": "Grass Valley",
+          "asset_category": "Performance Spaces",
+          "score": 29
+        },
+        {
+          "asset_idx": 293,
+          "asset_name": "Lucchesi Vineyards Tasting Room",
+          "asset_city": "Grass Valley",
+          "asset_category": "Galleries & Museums",
+          "score": 29
+        },
+        {
+          "asset_idx": 42,
+          "asset_name": "Lucchesi Vineyards Tasting Room",
+          "asset_city": "Grass Valley",
+          "asset_category": "Eat, Drink & Stay",
+          "score": 29
+        }
+      ]
     },
     {
       "venue_key": "meetingroom|pennvalley",
@@ -188,37 +219,6 @@
       "sample_event_id": "trumba-183038871",
       "sample_title": "Playwriting Group",
       "candidate_assets": []
-    },
-    {
-      "venue_key": "lucchesivineyards|",
-      "venue_name": "Lucchesi Vineyards",
-      "venue_city": "",
-      "count": 2,
-      "sample_event_id": "trumba-213299389",
-      "sample_title": "So Cozy Craft Time: Learn to Knit",
-      "candidate_assets": [
-        {
-          "asset_idx": 549,
-          "asset_name": "Lucchesi Vineyards & Winery",
-          "asset_city": "Grass Valley",
-          "asset_category": "Performance Spaces",
-          "score": 29
-        },
-        {
-          "asset_idx": 293,
-          "asset_name": "Lucchesi Vineyards Tasting Room",
-          "asset_city": "Grass Valley",
-          "asset_category": "Galleries & Museums",
-          "score": 29
-        },
-        {
-          "asset_idx": 42,
-          "asset_name": "Lucchesi Vineyards Tasting Room",
-          "asset_city": "Grass Valley",
-          "asset_category": "Eat, Drink & Stay",
-          "score": 29
-        }
-      ]
     },
     {
       "venue_key": "suttercreektheatre|nevadacounty",
