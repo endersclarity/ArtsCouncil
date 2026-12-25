@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24T14:38:39.946098+00:00",
+  "generated_at": "2026-12-25T14:30:57.533833+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 216,
+    "total_events": 218,
     "matched_events": 120,
-    "unmatched_events": 96,
+    "unmatched_events": 98,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 20,
     "matched_by_name_city_fuzzy": 94,
-    "upcoming_14d": 63
+    "upcoming_14d": 65
   },
   "unmatched_venues": [
     {
@@ -24,21 +24,21 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "sunday|nevadacity",
+      "venue_name": "Sunday",
+      "venue_city": "Nevada City",
+      "count": 8,
+      "sample_event_id": "trumba-209752862",
+      "sample_title": "Wallace & Gromit: The Classic Shorts",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "ctcclassroom|nevadacity",
       "venue_name": "CTC Classroom",
       "venue_city": "Nevada City",
       "count": 7,
       "sample_event_id": "libcal-LibCal-20247-16035875-20260316",
       "sample_title": "Ukulele for the People",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "thursday|nevadacity",
-      "venue_name": "Thursday",
-      "venue_city": "Nevada City",
-      "count": 7,
-      "sample_event_id": "trumba-208494282",
-      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -51,20 +51,20 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "sunday|nevadacity",
-      "venue_name": "Sunday",
-      "venue_city": "Nevada City",
-      "count": 6,
-      "sample_event_id": "trumba-209752862",
-      "sample_title": "Wallace & Gromit: The Classic Shorts",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "monday|nevadacity",
       "venue_name": "Monday",
       "venue_city": "Nevada City",
       "count": 6,
       "sample_event_id": "trumba-208494284",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "thursday|nevadacity",
+      "venue_name": "Thursday",
+      "venue_city": "Nevada City",
+      "count": 6,
+      "sample_event_id": "trumba-208494287",
       "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
@@ -449,6 +449,15 @@
       "count": 1,
       "sample_event_id": "trumba-191712441",
       "sample_title": "Spring Street Swing Out",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "sunday|grassvalley",
+      "venue_name": "Sunday",
+      "venue_city": "Grass Valley",
+      "count": 1,
+      "sample_event_id": "trumba-208494376",
+      "sample_title": "Pure Prairie League at The Center for the Arts",
       "candidate_assets": []
     }
   ],
