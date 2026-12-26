@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T14:30:57.533833+00:00",
+  "generated_at": "2026-12-26T13:57:27.567532+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 218,
-    "matched_events": 120,
-    "unmatched_events": 98,
+    "total_events": 217,
+    "matched_events": 118,
+    "unmatched_events": 99,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 20,
-    "matched_by_name_city_fuzzy": 94,
-    "upcoming_14d": 65
+    "matched_by_name_city_fuzzy": 92,
+    "upcoming_14d": 64
   },
   "unmatched_venues": [
     {
@@ -54,7 +54,7 @@
       "venue_key": "monday|nevadacity",
       "venue_name": "Monday",
       "venue_city": "Nevada City",
-      "count": 6,
+      "count": 7,
       "sample_event_id": "trumba-208494284",
       "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
