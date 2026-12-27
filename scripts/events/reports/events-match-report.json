@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26T13:57:27.567532+00:00",
+  "generated_at": "2026-12-27T14:14:12.576968+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 217,
-    "matched_events": 118,
-    "unmatched_events": 99,
+    "total_events": 215,
+    "matched_events": 117,
+    "unmatched_events": 98,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 20,
-    "matched_by_name_city_fuzzy": 92,
-    "upcoming_14d": 64
+    "matched_by_name_city_fuzzy": 91,
+    "upcoming_14d": 62
   },
   "unmatched_venues": [
     {
@@ -42,20 +42,20 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "saturday|nevadacity",
-      "venue_name": "Saturday",
-      "venue_city": "Nevada City",
-      "count": 7,
-      "sample_event_id": "trumba-213553359",
-      "sample_title": "LeGacy Presents \"Little Women\"",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "monday|nevadacity",
       "venue_name": "Monday",
       "venue_city": "Nevada City",
       "count": 7,
       "sample_event_id": "trumba-208494284",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "tuesday|nevadacity",
+      "venue_name": "Tuesday",
+      "venue_city": "Nevada City",
+      "count": 6,
+      "sample_event_id": "trumba-208494285",
       "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
@@ -69,43 +69,12 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "mcknightcrossingshoppingcenter|",
-      "venue_name": "McKnight crossing shopping center",
-      "venue_city": "",
-      "count": 5,
-      "sample_event_id": "trumba-191631949",
-      "sample_title": "Cars and coffee grass valley",
-      "candidate_assets": [
-        {
-          "asset_idx": 455,
-          "asset_name": "Pine Street Crossing at Nevada City",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        },
-        {
-          "asset_idx": 459,
-          "asset_name": "Purdon Crossing Bridge",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        },
-        {
-          "asset_idx": 469,
-          "asset_name": "Edwards Crossing Bridge",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        }
-      ]
-    },
-    {
-      "venue_key": "tuesday|nevadacity",
-      "venue_name": "Tuesday",
+      "venue_key": "saturday|nevadacity",
+      "venue_name": "Saturday",
       "venue_city": "Nevada City",
-      "count": 5,
-      "sample_event_id": "trumba-208494285",
-      "sample_title": "175 | Land, People, Culture",
+      "count": 6,
+      "sample_event_id": "trumba-213206921",
+      "sample_title": "Saturday Get Behind the Wheel Ceramics",
       "candidate_assets": []
     },
     {
@@ -134,6 +103,37 @@
       "sample_event_id": "trumba-208494286",
       "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
+    },
+    {
+      "venue_key": "mcknightcrossingshoppingcenter|",
+      "venue_name": "McKnight crossing shopping center",
+      "venue_city": "",
+      "count": 4,
+      "sample_event_id": "trumba-191631950",
+      "sample_title": "Cars and coffee grass valley",
+      "candidate_assets": [
+        {
+          "asset_idx": 455,
+          "asset_name": "Pine Street Crossing at Nevada City",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        },
+        {
+          "asset_idx": 459,
+          "asset_name": "Purdon Crossing Bridge",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        },
+        {
+          "asset_idx": 469,
+          "asset_name": "Edwards Crossing Bridge",
+          "asset_city": "",
+          "asset_category": "Historic Landmarks",
+          "score": 18
+        }
+      ]
     },
     {
       "venue_key": "unknownvenue|nevadacity",
