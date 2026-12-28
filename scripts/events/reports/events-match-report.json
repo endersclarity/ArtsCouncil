@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-27T14:14:12.576968+00:00",
+  "generated_at": "2026-12-28T17:29:36.653929+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 215,
+    "total_events": 217,
     "matched_events": 117,
-    "unmatched_events": 98,
+    "unmatched_events": 100,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 20,
     "matched_by_name_city_fuzzy": 91,
-    "upcoming_14d": 62
+    "upcoming_14d": 64
   },
   "unmatched_venues": [
     {
@@ -24,15 +24,6 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "sunday|nevadacity",
-      "venue_name": "Sunday",
-      "venue_city": "Nevada City",
-      "count": 8,
-      "sample_event_id": "trumba-209752862",
-      "sample_title": "Wallace & Gromit: The Classic Shorts",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "ctcclassroom|nevadacity",
       "venue_name": "CTC Classroom",
       "venue_city": "Nevada City",
@@ -42,12 +33,30 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "thursday|nevadacity",
+      "venue_name": "Thursday",
+      "venue_city": "Nevada City",
+      "count": 7,
+      "sample_event_id": "trumba-208494287",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "sunday|nevadacity",
+      "venue_name": "Sunday",
+      "venue_city": "Nevada City",
+      "count": 7,
+      "sample_event_id": "trumba-215784858",
+      "sample_title": "The Great Silence (Il Grande silenzio) (1968)",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "monday|nevadacity",
       "venue_name": "Monday",
       "venue_city": "Nevada City",
-      "count": 7,
-      "sample_event_id": "trumba-208494284",
-      "sample_title": "175 | Land, People, Culture",
+      "count": 6,
+      "sample_event_id": "trumba-195322428",
+      "sample_title": "Nevada City Odd Fellows Open Mic",
       "candidate_assets": []
     },
     {
@@ -60,11 +69,11 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "thursday|nevadacity",
-      "venue_name": "Thursday",
+      "venue_key": "wednesday|nevadacity",
+      "venue_name": "Wednesday",
       "venue_city": "Nevada City",
       "count": 6,
-      "sample_event_id": "trumba-208494287",
+      "sample_event_id": "trumba-208494286",
       "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
@@ -93,15 +102,6 @@
       "count": 4,
       "sample_event_id": "libcal-LibCal-20247-15952664-20260317",
       "sample_title": "English Language Class",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "wednesday|nevadacity",
-      "venue_name": "Wednesday",
-      "venue_city": "Nevada City",
-      "count": 4,
-      "sample_event_id": "trumba-208494286",
-      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -151,6 +151,15 @@
       "count": 3,
       "sample_event_id": "gvda-173596655",
       "sample_title": "STEAM Exploration Saturdays",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "membershomes|",
+      "venue_name": "Members homes",
+      "venue_city": "",
+      "count": 3,
+      "sample_event_id": "trumba-183038871",
+      "sample_title": "Playwriting Group",
       "candidate_assets": []
     },
     {
@@ -209,15 +218,6 @@
       "count": 2,
       "sample_event_id": "gvda-191631909",
       "sample_title": "Cars and coffee grass valley",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "membershomes|",
-      "venue_name": "Members homes",
-      "venue_city": "",
-      "count": 2,
-      "sample_event_id": "trumba-183038871",
-      "sample_title": "Playwriting Group",
       "candidate_assets": []
     },
     {
