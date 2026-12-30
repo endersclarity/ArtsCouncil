@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T15:36:57.600244+00:00",
+  "generated_at": "2026-12-30T14:52:46.847956+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
     "total_events": 227,
-    "matched_events": 119,
-    "unmatched_events": 108,
+    "matched_events": 121,
+    "unmatched_events": 106,
     "matched_by_pid": 0,
     "matched_by_alias": 7,
     "matched_by_name_city": 20,
-    "matched_by_name_city_fuzzy": 92,
+    "matched_by_name_city_fuzzy": 94,
     "upcoming_14d": 74
   },
   "unmatched_venues": [
@@ -30,15 +30,6 @@
       "count": 9,
       "sample_event_id": "gvda-197068116",
       "sample_title": "Reluctant Reformers: Mary Hallock Foote and Julia Morgan in the Progressive Era by Mary-Jo Wainwright",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "tuesday|nevadacity",
-      "venue_name": "Tuesday",
-      "venue_city": "Nevada City",
-      "count": 8,
-      "sample_event_id": "trumba-208494285",
-      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -74,6 +65,15 @@
       "venue_city": "Nevada City",
       "count": 7,
       "sample_event_id": "trumba-208494289",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "tuesday|nevadacity",
+      "venue_name": "Tuesday",
+      "venue_city": "Nevada City",
+      "count": 7,
+      "sample_event_id": "trumba-208494290",
       "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
@@ -291,37 +291,6 @@
       "sample_event_id": "gvda-183038851",
       "sample_title": "Playwriting Group",
       "candidate_assets": []
-    },
-    {
-      "venue_key": "kidzonechildrensmuseum|",
-      "venue_name": "KidZone Children’s Museum",
-      "venue_city": "",
-      "count": 1,
-      "sample_event_id": "trumba-215664647",
-      "sample_title": "Snow Science Field Camp - Grades 3-5",
-      "candidate_assets": [
-        {
-          "asset_idx": 282,
-          "asset_name": "Emigrant Trail Museum",
-          "asset_city": "Truckee",
-          "asset_category": "Galleries & Museums",
-          "score": 16
-        },
-        {
-          "asset_idx": 285,
-          "asset_name": "Grass Roots Antique Tool Museum",
-          "asset_city": "Nevada City",
-          "asset_category": "Galleries & Museums",
-          "score": 16
-        },
-        {
-          "asset_idx": 297,
-          "asset_name": "Narrow Gauge Railroad Museum",
-          "asset_city": "Nevada City",
-          "asset_category": "Galleries & Museums",
-          "score": 16
-        }
-      ]
     },
     {
       "venue_key": "peacelutheranchurch|",
