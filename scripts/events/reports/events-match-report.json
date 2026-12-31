@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T14:52:46.847956+00:00",
+  "generated_at": "2026-12-31T15:03:49.142794+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 227,
-    "matched_events": 121,
+    "total_events": 226,
+    "matched_events": 120,
     "unmatched_events": 106,
     "matched_by_pid": 0,
     "matched_by_alias": 7,
     "matched_by_name_city": 20,
-    "matched_by_name_city_fuzzy": 94,
-    "upcoming_14d": 74
+    "matched_by_name_city_fuzzy": 93,
+    "upcoming_14d": 73
   },
   "unmatched_venues": [
     {
@@ -30,15 +30,6 @@
       "count": 9,
       "sample_event_id": "gvda-197068116",
       "sample_title": "Reluctant Reformers: Mary Hallock Foote and Julia Morgan in the Progressive Era by Mary-Jo Wainwright",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "wednesday|nevadacity",
-      "venue_name": "Wednesday",
-      "venue_city": "Nevada City",
-      "count": 8,
-      "sample_event_id": "trumba-208494286",
-      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -78,6 +69,15 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "wednesday|nevadacity",
+      "venue_name": "Wednesday",
+      "venue_city": "Nevada City",
+      "count": 7,
+      "sample_event_id": "trumba-208494291",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "saturday|nevadacity",
       "venue_name": "Saturday",
       "venue_city": "Nevada City",
@@ -87,28 +87,10 @@
       "candidate_assets": []
     },
     {
-      "venue_key": "axisgallery|nevadacounty",
-      "venue_name": "Axis Gallery",
-      "venue_city": "Nevada County",
-      "count": 4,
-      "sample_event_id": "kvmr-348660-1772884800-1772902800-20260307",
-      "sample_title": "\"The Winters Where Catfish Sings\": Exhibition by Sokthea Chan at Axis Gallery",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "studynook|grassvalley",
-      "venue_name": "Study Nook",
-      "venue_city": "Grass Valley",
-      "count": 4,
-      "sample_event_id": "libcal-LibCal-20247-15952664-20260317",
-      "sample_title": "English Language Class",
-      "candidate_assets": []
-    },
-    {
       "venue_key": "mcknightcrossingshoppingcenter|",
       "venue_name": "McKnight crossing shopping center",
       "venue_city": "",
-      "count": 4,
+      "count": 5,
       "sample_event_id": "trumba-191631950",
       "sample_title": "Cars and coffee grass valley",
       "candidate_assets": [
@@ -136,6 +118,24 @@
       ]
     },
     {
+      "venue_key": "axisgallery|nevadacounty",
+      "venue_name": "Axis Gallery",
+      "venue_city": "Nevada County",
+      "count": 4,
+      "sample_event_id": "kvmr-348660-1772884800-1772902800-20260307",
+      "sample_title": "\"The Winters Where Catfish Sings\": Exhibition by Sokthea Chan at Axis Gallery",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "studynook|grassvalley",
+      "venue_name": "Study Nook",
+      "venue_city": "Grass Valley",
+      "count": 4,
+      "sample_event_id": "libcal-LibCal-20247-15952664-20260317",
+      "sample_title": "English Language Class",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "unknownvenue|nevadacity",
       "venue_name": "Unknown venue",
       "venue_city": "Nevada City",
@@ -151,15 +151,6 @@
       "count": 3,
       "sample_event_id": "gvda-173596655",
       "sample_title": "STEAM Exploration Saturdays",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "membershomes|",
-      "venue_name": "Members homes",
-      "venue_city": "",
-      "count": 3,
-      "sample_event_id": "trumba-183038871",
-      "sample_title": "Playwriting Group",
       "candidate_assets": []
     },
     {
@@ -218,6 +209,15 @@
       "count": 2,
       "sample_event_id": "gvda-191631909",
       "sample_title": "Cars and coffee grass valley",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "membershomes|",
+      "venue_name": "Members homes",
+      "venue_city": "",
+      "count": 2,
+      "sample_event_id": "trumba-183038872",
+      "sample_title": "Playwriting Group",
       "candidate_assets": []
     },
     {
@@ -427,6 +427,15 @@
       "count": 1,
       "sample_event_id": "trumba-208494376",
       "sample_title": "Pure Prairie League at The Center for the Arts",
+      "candidate_assets": []
+    },
+    {
+      "venue_key": "saturday|grassvalley",
+      "venue_name": "Saturday",
+      "venue_city": "Grass Valley",
+      "count": 1,
+      "sample_event_id": "trumba-209502843",
+      "sample_title": "Take it to the Limit: The Music & Legacy of The Eagles at The Center for the Arts",
       "candidate_assets": []
     }
   ],
