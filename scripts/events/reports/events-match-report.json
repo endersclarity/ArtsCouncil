@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-31T15:03:49.142794+00:00",
+  "generated_at": "2027-01-01T15:34:38.458764+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 226,
-    "matched_events": 120,
+    "total_events": 225,
+    "matched_events": 119,
     "unmatched_events": 106,
     "matched_by_pid": 0,
-    "matched_by_alias": 7,
+    "matched_by_alias": 6,
     "matched_by_name_city": 20,
     "matched_by_name_city_fuzzy": 93,
-    "upcoming_14d": 73
+    "upcoming_14d": 72
   },
   "unmatched_venues": [
     {
-      "venue_key": "thursday|nevadacity",
-      "venue_name": "Thursday",
+      "venue_key": "sunday|nevadacity",
+      "venue_name": "Sunday",
       "venue_city": "Nevada City",
       "count": 10,
-      "sample_event_id": "trumba-208494287",
-      "sample_title": "175 | Land, People, Culture",
+      "sample_event_id": "trumba-215784858",
+      "sample_title": "The Great Silence (Il Grande silenzio) (1968)",
       "candidate_assets": []
     },
     {
@@ -33,21 +33,21 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "thursday|nevadacity",
+      "venue_name": "Thursday",
+      "venue_city": "Nevada City",
+      "count": 9,
+      "sample_event_id": "trumba-208494292",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "ctcclassroom|nevadacity",
       "venue_name": "CTC Classroom",
       "venue_city": "Nevada City",
       "count": 7,
       "sample_event_id": "libcal-LibCal-20247-16035875-20260316",
       "sample_title": "Ukulele for the People",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "sunday|nevadacity",
-      "venue_name": "Sunday",
-      "venue_city": "Nevada City",
-      "count": 7,
-      "sample_event_id": "trumba-215784858",
-      "sample_title": "The Great Silence (Il Grande silenzio) (1968)",
       "candidate_assets": []
     },
     {
@@ -290,46 +290,6 @@
       "count": 1,
       "sample_event_id": "gvda-183038851",
       "sample_title": "Playwriting Group",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "peacelutheranchurch|",
-      "venue_name": "PEACE LUTHERAN CHURCH",
-      "venue_city": "",
-      "count": 1,
-      "sample_event_id": "trumba-216116187",
-      "sample_title": "A Very Special News Year's Eve Concert",
-      "candidate_assets": [
-        {
-          "asset_idx": 349,
-          "asset_name": "Saint Paul Lutheran Church Site",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 28
-        },
-        {
-          "asset_idx": 373,
-          "asset_name": "Emmanuel Episcopal Church",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 16
-        },
-        {
-          "asset_idx": 407,
-          "asset_name": "Saint Canice Catholic Church",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 16
-        }
-      ]
-    },
-    {
-      "venue_key": "thursday|grassvalley",
-      "venue_name": "Thursday",
-      "venue_city": "Grass Valley",
-      "count": 1,
-      "sample_event_id": "trumba-209759766",
-      "sample_title": "The Brothers Comatose: NYE 2026!",
       "candidate_assets": []
     },
     {
