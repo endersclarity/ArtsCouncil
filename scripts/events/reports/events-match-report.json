@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-01T15:34:38.458764+00:00",
+  "generated_at": "2027-01-02T14:15:22.739543+00:00",
   "source_events_file": "website/cultural-map-redesign/events-merged-flat.json",
   "source_data_file": "website/cultural-map-redesign/data.json",
   "source_aliases_file": "scripts/events/venue_aliases.json",
   "stats": {
-    "total_events": 225,
-    "matched_events": 119,
+    "total_events": 224,
+    "matched_events": 118,
     "unmatched_events": 106,
     "matched_by_pid": 0,
     "matched_by_alias": 6,
     "matched_by_name_city": 20,
-    "matched_by_name_city_fuzzy": 93,
-    "upcoming_14d": 72
+    "matched_by_name_city_fuzzy": 92,
+    "upcoming_14d": 71
   },
   "unmatched_venues": [
     {
@@ -33,6 +33,15 @@
       "candidate_assets": []
     },
     {
+      "venue_key": "monday|nevadacity",
+      "venue_name": "Monday",
+      "venue_city": "Nevada City",
+      "count": 9,
+      "sample_event_id": "trumba-208494289",
+      "sample_title": "175 | Land, People, Culture",
+      "candidate_assets": []
+    },
+    {
       "venue_key": "thursday|nevadacity",
       "venue_name": "Thursday",
       "venue_city": "Nevada City",
@@ -48,15 +57,6 @@
       "count": 7,
       "sample_event_id": "libcal-LibCal-20247-16035875-20260316",
       "sample_title": "Ukulele for the People",
-      "candidate_assets": []
-    },
-    {
-      "venue_key": "monday|nevadacity",
-      "venue_name": "Monday",
-      "venue_city": "Nevada City",
-      "count": 7,
-      "sample_event_id": "trumba-208494289",
-      "sample_title": "175 | Land, People, Culture",
       "candidate_assets": []
     },
     {
@@ -291,54 +291,6 @@
       "sample_event_id": "gvda-183038851",
       "sample_title": "Playwriting Group",
       "candidate_assets": []
-    },
-    {
-      "venue_key": "atelier|",
-      "venue_name": "Atelier",
-      "venue_city": "",
-      "count": 1,
-      "sample_event_id": "trumba-114306320",
-      "sample_title": "#socialsketch + #write_on",
-      "candidate_assets": [
-        {
-          "asset_idx": 275,
-          "asset_name": "Atelier",
-          "asset_city": "Truckee",
-          "asset_category": "Galleries & Museums",
-          "score": 17
-        }
-      ]
-    },
-    {
-      "venue_key": "historicdowntowntruckee|",
-      "venue_name": "Historic Downtown Truckee",
-      "venue_city": "",
-      "count": 1,
-      "sample_event_id": "trumba-101048726",
-      "sample_title": "First Fridays",
-      "candidate_assets": [
-        {
-          "asset_idx": 574,
-          "asset_name": "Historic Mount St. Mary’s Preservation Committee",
-          "asset_city": "Grass Valley",
-          "asset_category": "Preservation & Culture",
-          "score": 18
-        },
-        {
-          "asset_idx": 583,
-          "asset_name": "North Star Historic Conservancy",
-          "asset_city": "Grass Valley",
-          "asset_category": "Preservation & Culture",
-          "score": 18
-        },
-        {
-          "asset_idx": 346,
-          "asset_name": "Chicago Park Historic Agricultural Community",
-          "asset_city": "",
-          "asset_category": "Historic Landmarks",
-          "score": 18
-        }
-      ]
     },
     {
       "venue_key": "seventhdayadventistchurch|",
